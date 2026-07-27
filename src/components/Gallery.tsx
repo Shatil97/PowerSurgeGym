@@ -3,74 +3,58 @@ interface GalleryProps {
 }
 
 export default function Gallery({ onOpenModal }: GalleryProps) {
-  const images = [
-    {
-      title: "Equipment Zone",
-      src: "https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=600&q=80",
-    },
-    {
-      title: "Workout Area",
-      src: "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=600&q=80",
-    },
-    {
-      title: "Members Training",
-      src: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=600&q=80",
-    },
-    {
-      title: "Cardio Zone",
-      src: "https://images.unsplash.com/photo-1576678927484-cc909957088c?auto=format&fit=crop&w=600&q=80",
-    },
-    {
-      title: "Strength Zone",
-      src: "https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?auto=format&fit=crop&w=600&q=80",
-    },
-    {
-      title: "Reception & Support",
-      src: "https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&w=600&q=80",
-    },
-  ];
-
   return (
-    <section id="gallery" className="py-24 relative z-10">
-      <div className="max-w-[1240px] mx-auto px-6">
-        <div className="text-center mb-16">
-          <div className="section-tag">Take A Tour</div>
-          <h2 className="font-display text-4xl sm:text-6xl tracking-wide uppercase mb-4">
+    <section className="py-20 bg-surface-container-lowest px-4 sm:px-10" id="gallery">
+      <div className="max-w-container-max mx-auto">
+        <div className="flex flex-col md:flex-row justify-between items-center mb-12 gap-6">
+          <h2 className="font-headline text-3xl sm:text-5xl font-bold uppercase italic text-white">
             Inside PowerSurge
           </h2>
-          <p className="text-text-muted text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-            Take a look at our clean, spacious workout zones and heavy duty fitness machinery.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
-          {images.map((item, idx) => (
-            <div
-              key={idx}
-              className="group relative h-72 rounded-2xl overflow-hidden border border-border-subtle hover:border-border-highlight transition-all shadow-card cursor-pointer"
-            >
-              <img
-                src={item.src}
-                alt={item.title}
-                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 filter brightness-75 group-hover:brightness-100"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-bg-dark/90 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity" />
-              <div className="absolute bottom-5 left-5 z-10">
-                <h3 className="font-display text-2xl text-white uppercase tracking-wider group-hover:text-primary-volt transition-colors">
-                  {item.title}
-                </h3>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        <div className="text-center">
           <button
             onClick={() => onOpenModal("Full Gallery View")}
-            className="px-8 py-4 rounded-xl font-bold text-sm bg-white/5 text-white border border-border-subtle hover:bg-white/10 hover:border-border-highlight transition-all"
+            className="px-8 py-3 border border-outline-variant text-on-surface uppercase font-body text-xs font-bold tracking-wider rounded-xl hover:border-primary transition-all"
           >
             View Full Gallery
           </button>
+        </div>
+
+        {/* Bento Grid */}
+        <div className="grid grid-cols-12 gap-6">
+          <div className="col-span-12 md:col-span-8 h-80 overflow-hidden border border-outline-variant rounded-xl">
+            <img
+              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer"
+              alt="Weightlifting Arena"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPmx48U-9tem7bAsnkcliiRdKazKiXecih3dem_9XMKxOlY2W-NJBPt2HsqB7kThH855vzTdUH1br-xqS1wqkXZXzZ3qWHLHZbY9c-WxuJhHm4kItbA0wtVPD6fchInk0xB140r7eY2t-tYZtii7tHif55_URAOSjcXSOvbiD2iAiZ0QgN1gmEaRdljE7bpgr9URtDkVgz_A7OuF6zwB_nU71K1gtn_BwPZrYGxVAjmBpS8hDTuEy0GUuOcExnaRaKlsRJaMgo-79b"
+            />
+          </div>
+          <div className="col-span-12 md:col-span-4 h-80 overflow-hidden border border-outline-variant rounded-xl">
+            <img
+              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer"
+              alt="Cardio Zone"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6t84MH1MUWnyDOUVUfwfDZDjacX9rp6GIAayF8KswA6TdO8FOLpvXZ2G83PlpiE9s8g6XCpXTpOlhk8uQbrjGm7v2aZ40r8GbIkZgQsluF49FAX2Ho7dxPBFJDVuuQDa6MqGW6XkAY-p0fJdRSmQXooJL5HQL_v3me0mcckSbduJYR0Q0dkjVcHFyioOotlpqvOttM1rN_CcSc2DEAFWrhD4kgC5ztBfz2ezAl5-BxfRCAqXuAJwghvVpRG7DO6-V3RNVPt1qEt48"
+            />
+          </div>
+          <div className="col-span-12 md:col-span-4 h-64 overflow-hidden border border-outline-variant rounded-xl">
+            <img
+              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer"
+              alt="Dumbbell Training"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTBDKvbj3IeT-W4Wd11laEtlBkN9SQqNNPmgjIFWRsq0ORf8Nle6tGri5_xqDc1iwpGX4A_Q75-DIgQwAjlJc7W3XaxnEQV7Bq5NsYx3_XFl9No2gddnduQFd3U34fyJijHTmJHdHMBX-ZK-CjUQFDW_0u1FwYytaCajEWr67ZLbANglGX9RX7dUAnoK7fKXb8zurfKQlFhteBP6VAoM4YLYBtUOy5yEziuIyN6UToI7U1kNopolAEmgIXznyJGnSmDt4VspTeDKRh"
+            />
+          </div>
+          <div className="col-span-12 md:col-span-4 h-64 overflow-hidden border border-outline-variant rounded-xl">
+            <img
+              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer"
+              alt="Gym Reception"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMz2L8kklwjMHrKM4nfo3nTO8jiPxWlj-vncfMtrntaRzr3thwD_A6wCDJdirBvC0NW4XhwyaNYn6x259foJjZBYYtp8_ha4zvtMu5Q8bLKjfN1UnpzTxOu-gwOU5Esc20NiCg2hTkic97DGvBEivviV1FycBXRHp5kvCScyntL5LXQmrBPuDbBrPNYUN5D4r0k1WyQqC6qFiu-ltSWK0aEdAlFQPJBuEEnELQK31ggXcFn1Vm7ZVqBPaZT6XMMaOfadfkJ5r9mdOl"
+            />
+          </div>
+          <div className="col-span-12 md:col-span-4 h-64 overflow-hidden border border-outline-variant rounded-xl">
+            <img
+              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer"
+              alt="Squat Racks & Barbell Zone"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGfbtt8TiTuAQilhGGa7MWYYpMo6zL9FlibIlUzYPLvwgVvRfev4Jy9PQWw-IwI-uq2Zm1SWtylVHYTI0EROcEKaBVp4RV3lKjvy5ycCMF1efEgazahYUvvgJ8XX0DCrvkOeO-I0Vm9imQsx9qywqWlQfEXmqs7q0vwtPCm5Bh6oZZmMXRPHl0Tkg4Lef1cUNhkhIgM8TUt9xJj6vPyH9kr26LC15UjPC1otFOgATAZFtfuYw01AtU50z7eBZ_fE0N_Xn5we2GW0Kv"
+            />
+          </div>
         </div>
       </div>
     </section>

@@ -1,66 +1,55 @@
-import Link from "next/link";
-import { CheckCircle2 } from "lucide-react";
+import { CheckCircle } from "lucide-react";
 
-export default function About() {
-  const highlights = [
-    "Affordable Membership",
-    "Spacious Gym Area",
-    "Clean & Hygienic",
-    "Professional Support",
+interface AboutProps {
+  onOpenModal: (planName?: string) => void;
+}
+
+export default function About({ onOpenModal }: AboutProps) {
+  const points = [
+    "Affordable Membership tiers for everyone",
+    "Spacious 4000+ sq ft Gym Floor",
+    "Surgically Clean Training Environment",
+    "Professional High-Performance Support",
   ];
 
   return (
-    <section id="about" className="py-24 relative z-10">
-      <div className="max-w-[1240px] mx-auto px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          {/* Image Wrapper */}
-          <div className="relative group">
-            <div className="relative h-[420px] sm:h-[500px] rounded-3xl overflow-hidden border border-border-subtle shadow-card">
-              <img
-                src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1000&q=80"
-                alt="Inside PowerSurge Gym"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 filter brightness-90"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-bg-dark/80 via-transparent to-transparent" />
-            </div>
+    <section className="py-20 bg-surface-container-low px-4 sm:px-10 overflow-hidden" id="about">
+      <div className="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20 items-center">
+        {/* Image Frame with Corner Brackets */}
+        <div className="relative">
+          <div className="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-primary pointer-events-none z-10" />
+          <div className="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-primary pointer-events-none z-10" />
+          <img
+            className="w-full aspect-square object-cover border border-outline-variant grayscale hover:grayscale-0 transition-all duration-500 rounded-xl"
+            alt="PowerSurge Gym Floor Mirpur-2"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfp0cBtYYajjkhuvTqf3mpq9UXThfllWmJPC_KzDayOS5TfVZ6kzB3nximdZvgNsds1NorClK41uImm6w0IZXu9sJWBi32vVUYPM-t8rYoLNYpXVxTmV5m_xpRzJ3ZE92C9Tmnc6uF1Rfa_5eV1DrRJwn7ndXan_KYTSm07rvzh8FOah76d3EjYblFD_g_2taeY_Ei_l7GQ5AVpYXLrLMattzIKj-PMvlbwiba2Vtciy6pnzYz13SGBtPCbhvxbmmwVWK4F5zxmkIJ"
+          />
+        </div>
 
-            {/* Badge overlay */}
-            <div className="absolute -bottom-6 -right-2 sm:right-6 bg-bg-surface border border-border-highlight p-5 rounded-2xl shadow-volt backdrop-blur-md">
-              <h4 className="font-display text-2xl text-primary-volt tracking-wide leading-none">
-                MIRPUR-2
-              </h4>
-              <p className="text-xs font-bold text-text-muted uppercase tracking-wider">
-                Fitness Hub
-              </p>
-            </div>
-          </div>
+        {/* Content */}
+        <div className="space-y-6">
+          <h2 className="font-headline text-3xl sm:text-5xl font-bold uppercase italic text-white leading-tight">
+            About PowerSurge
+          </h2>
+          <p className="font-body text-base text-on-surface-variant leading-relaxed">
+            Born from the need for a no-nonsense, high-performance training ground in Mirpur-2, PowerSurge Gym is more than just a fitness center. We are a dedicated ecosystem for physical transformation, blending modern technical expertise with a gritty commitment to results.
+          </p>
 
-          {/* Content */}
-          <div>
-            <div className="section-tag">About Us</div>
-            <h2 className="font-display text-4xl sm:text-6xl tracking-wide uppercase mb-6 leading-tight">
-              About PowerSurge
-            </h2>
-            <p className="text-text-muted text-base sm:text-lg mb-8 leading-relaxed">
-              PowerSurge Gym & Health Club provides a welcoming environment where anyone—from complete beginners to experienced athletes—can train confidently with modern equipment and professional guidance.
-            </p>
+          <ul className="space-y-4 py-2">
+            {points.map((point, idx) => (
+              <li key={idx} className="flex items-center gap-3">
+                <CheckCircle className="w-5 h-5 text-primary shrink-0" />
+                <span className="font-body text-sm sm:text-base text-on-surface">{point}</span>
+              </li>
+            ))}
+          </ul>
 
-            <div className="grid grid-cols-2 gap-4 mb-10">
-              {highlights.map((item, idx) => (
-                <div key={idx} className="flex items-center gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-primary-volt shrink-0" />
-                  <span className="text-sm font-bold text-white">{item}</span>
-                </div>
-              ))}
-            </div>
-
-            <Link
-              href="#contact"
-              className="inline-flex items-center justify-center px-8 py-4 rounded-xl font-extrabold text-sm bg-primary-volt text-bg-dark shadow-volt hover:bg-[#d8ff26] hover:-translate-y-1 transition-all"
-            >
-              Learn More
-            </Link>
-          </div>
+          <button
+            onClick={() => onOpenModal("About Learn More")}
+            className="px-8 py-3 bg-surface border border-outline-variant text-on-surface font-body text-xs font-bold uppercase tracking-wider rounded-xl hover:border-primary transition-all"
+          >
+            Learn More
+          </button>
         </div>
       </div>
     </section>

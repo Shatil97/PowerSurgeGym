@@ -1,0 +1,679 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>PowerSurge Gym | Mirpur-2 High Performance Fitness</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Geist:wght@100;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        body {
+            background-color: #0a0a0a;
+            color: #e5e2e1;
+            scroll-behavior: smooth;
+        }
+        .red-glow-hover:hover {
+            box-shadow: 0 0 15px rgba(239, 68, 68, 0.4);
+        }
+        .energy-bar-active {
+            position: relative;
+        }
+        .energy-bar-active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #ef4444;
+        }
+        .glass-panel {
+            background: rgba(23, 23, 23, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#e5e2e1",
+                        "on-secondary-fixed": "#1b1b1c",
+                        "surface-container-high": "#2a2a2a",
+                        "primary": "#ef4444",
+                        "on-primary-fixed-variant": "#930013",
+                        "surface-bright": "#3a3939",
+                        "on-surface-variant": "#e4beba",
+                        "on-primary-container": "#5c0008",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-error": "#690005",
+                        "tertiary-container": "#909191",
+                        "inverse-primary": "#b91a24",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "surface": "#131313",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "on-primary-fixed": "#410004",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-secondary-container": "#b7b5b4",
+                        "secondary": "#c8c6c5",
+                        "on-tertiary": "#2f3131",
+                        "tertiary-fixed": "#e2e2e2",
+                        "outline": "#ab8986",
+                        "error": "#ffb4ab",
+                        "surface-container": "#201f1f",
+                        "on-primary": "#68000a",
+                        "primary-fixed": "#ffdad7",
+                        "on-background": "#e5e2e1",
+                        "surface-container-highest": "#353534",
+                        "on-secondary": "#303030",
+                        "inverse-on-surface": "#313030",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "tertiary": "#c6c6c7",
+                        "surface-variant": "#353534",
+                        "secondary-container": "#474746",
+                        "surface-container-low": "#1c1b1b",
+                        "on-error-container": "#ffdad6",
+                        "outline-variant": "#5b403e",
+                        "background": "#131313",
+                        "surface-dim": "#131313",
+                        "primary-container": "#ef4444",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#e5e2e1",
+                        "primary-fixed-dim": "#ef4444",
+                        "surface-tint": "#ef4444",
+                        "on-tertiary-container": "#282a2a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.75rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "stack-md": "16px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "40px",
+                        "stack-lg": "32px",
+                        "gutter": "24px",
+                        "container-max": "1440px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "mono-data": ["Geist"],
+                        "label-sm": ["Geist"],
+                        "headline-xl": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "headline-lg-mobile": ["Space Grotesk"],
+                        "body-md": ["Geist"]
+                    },
+                    "fontSize": {
+                        "mono-data": ["14px", {"lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                        "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface">
+<!-- 1. HEADER -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant py-stack-md">
+<div class="flex justify-between items-center px-margin-desktop py-stack-md w-full max-w-container-max mx-auto">
+<div class="font-headline-lg text-headline-lg font-bold text-primary uppercase tracking-tighter">
+            PowerSurge Gym
+        </div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-body-md text-body-md text-primary energy-bar-active" href="#">Home</a>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary transition-colors" href="#about">About</a>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary transition-colors" href="#membership">Membership</a>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary transition-colors" href="#services">Services</a>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary transition-colors" href="#trainers">Trainers</a>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary transition-colors" href="#testimonials">Reviews</a>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary transition-colors" href="#contact">Contact</a>
+</nav>
+<div class="flex gap-4 items-center">
+<button class="hidden lg:block px-6 py-2 border border-on-surface text-on-surface font-label-sm uppercase rounded-xl hover:border-primary hover:text-primary transition-all active:scale-95">Call Now</button>
+<button class="px-6 py-2 bg-primary-container text-white font-label-sm uppercase rounded-xl red-glow-hover active:scale-95 transition-all">Join Today</button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- 2. HERO -->
+<section class="relative min-h-[90vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A high-energy, cinematic shot of a modern industrial gym interior in Mirpur-2, featuring high-end chrome weight machines and red LED accent lighting. The atmosphere is dark and intense, with dust motes dancing in dramatic shafts of light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1-esCE8xtoRQibrKexPutFWDP6iPbHsgkyMOBOTuwLuSXhLtZx3gkmBRpQtG0xCafUbVnrqZYbSZjjIvYgPyLpfwDqgz8LVHehWvppQRKeMu3uU-QSB22s3R_lTWHCYHgv1llUnpKFc0M3LDhvzGDFgvQMQonG6k4XAmsy9u9fhGlmCICdPjyclJ7vQBTzS5luk8XN1UVqQtjWzHv1CHX1G70onPJw6UTlCjpXs857blPASZ82aiCprOnZZBaSv4l9wAZnvT0gZGj">
+</div>
+<div class="relative z-20 px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl space-y-stack-lg">
+<h1 class="font-headline-xl text-headline-xl text-white uppercase italic">
+                    Power Your Body.<br><span class="text-primary">Strengthen Your Life.</span>
+</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-lg">
+                    Affordable fitness training with modern equipment, experienced trainers and flexible memberships in Mirpur-2.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="px-8 py-4 bg-primary-container text-white font-label-sm uppercase text-lg rounded-xl red-glow-hover transition-all">Join Now</button>
+<button class="px-8 py-4 border border-white text-white font-label-sm uppercase text-lg rounded-xl hover:bg-white hover:text-black transition-all">View Membership</button>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter pt-12 border-t border-outline-variant/30">
+<div>
+<p class="text-primary font-bold text-2xl">500+</p>
+<p class="text-on-surface-variant text-xs uppercase tracking-widest">Members</p>
+</div>
+<div>
+<p class="text-primary font-bold text-2xl">20+</p>
+<p class="text-on-surface-variant text-xs uppercase tracking-widest">Equipment</p>
+</div>
+<div>
+<p class="text-primary font-bold text-2xl">7AM-11PM</p>
+<p class="text-on-surface-variant text-xs uppercase tracking-widest">Hours</p>
+</div>
+<div>
+<p class="text-primary font-bold text-2xl">Affordable</p>
+<p class="text-on-surface-variant text-xs uppercase tracking-widest">Plans</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. WHY POWERSURGE -->
+<section class="py-stack-lg bg-surface-container-lowest px-margin-desktop" id="services">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+<h2 class="font-headline-lg text-headline-lg uppercase italic border-l-4 border-primary pl-4">Why Choose PowerSurge Gym?</h2>
+
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="p-8 bg-surface-container border border-outline-variant rounded-xl hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform">fitness_center</span>
+<h3 class="font-headline-lg-mobile mb-2">Modern Equipment</h3>
+<p class="text-on-surface-variant text-sm">State-of-the-art machinery sourced from global leaders in biomechanical fitness.</p>
+</div>
+<div class="p-8 bg-surface-container border border-outline-variant rounded-xl hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform">workspace_premium</span>
+<h3 class="font-headline-lg-mobile mb-2">Experienced Trainers</h3>
+<p class="text-on-surface-variant text-sm">Certified professionals dedicated to optimizing your performance and safety.</p>
+</div>
+<div class="p-8 bg-surface-container border border-outline-variant rounded-xl hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform">payments</span>
+<h3 class="font-headline-lg-mobile mb-2">Budget Friendly</h3>
+<p class="text-on-surface-variant text-sm">Premium fitness access at a fraction of the cost. No hidden fees, just pure iron.</p>
+</div>
+<div class="p-8 bg-surface-container border border-outline-variant rounded-xl hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform">schedule</span>
+<h3 class="font-headline-lg-mobile mb-2">Long Opening Hours</h3>
+<p class="text-on-surface-variant text-sm">Open from 7AM to 11PM to fit into your high-velocity lifestyle and schedule.</p>
+</div>
+<div class="p-8 bg-surface-container border border-outline-variant rounded-xl hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform">location_on</span>
+<h3 class="font-headline-lg-mobile mb-2">Convenient Location</h3>
+<p class="text-on-surface-variant text-sm">Heart of Mirpur-2, easily accessible from all major residential blocks.</p>
+</div>
+<div class="p-8 bg-surface-container border border-outline-variant rounded-xl hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform">groups</span>
+<h3 class="font-headline-lg-mobile mb-2">Friendly Community</h3>
+<p class="text-on-surface-variant text-sm">Join a brotherhood of intensity. We grow stronger together every single day.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. ABOUT US -->
+<section class="py-stack-lg bg-surface-container-low px-margin-desktop overflow-hidden" id="about">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="relative">
+<div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-primary"></div>
+<div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-primary"></div>
+<img class="w-full aspect-square object-cover border border-outline-variant grayscale hover:grayscale-0 transition-all duration-500 rounded-xl" data-alt="A wide-angle, symmetrical shot of the PowerSurge Gym interior in Mirpur-2." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfp0cBtYYajjkhuvTqf3mpq9UXThfllWmJPC_KzDayOS5TfVZ6kzB3nximdZvgNsds1NorClK41uImm6w0IZXu9sJWBi32vVUYPM-t8rYoLNYpXVxTmV5m_xpRzJ3ZE92C9Tmnc6uF1Rfa_5eV1DrRJwn7ndXan_KYTSm07rvzh8FOah76d3EjYblFD_g_2taeY_Ei_l7GQ5AVpYXLrLMattzIKj-PMvlbwiba2Vtciy6pnzYz13SGBtPCbhvxbmmwVWK4F5zxmkIJ">
+</div>
+<div class="space-y-stack-md">
+<h2 class="font-headline-lg text-headline-lg uppercase italic">About PowerSurge</h2>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    Born from the need for a no-nonsense, high-performance training ground in Mirpur-2, PowerSurge Gym is more than just a fitness center. We are a dedicated ecosystem for physical transformation, blending modern technical expertise with a gritty commitment to results.
+                </p>
+<ul class="space-y-4 py-4">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md">Affordable Membership tiers for everyone</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md">Spacious 4000+ sq ft Gym Floor</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md">Surgically Clean Training Environment</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md">Professional High-Performance Support</span>
+</li>
+</ul>
+<button class="px-8 py-3 bg-surface border border-outline-variant text-on-surface font-label-sm uppercase rounded-xl hover:border-primary transition-all">Learn More</button>
+</div>
+</div>
+</section>
+<!-- 4. TRANSFORMATION STORIES (RELOCATED) -->
+<section class="py-stack-lg px-margin-desktop bg-background" id="testimonials">
+<div class="max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-primary uppercase italic mb-12 text-center">Transformation Stories</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1: Alex Rivera -->
+<div class="bg-surface-container border border-outline-variant rounded-xl overflow-hidden hover:border-primary transition-all group">
+<div class="aspect-video overflow-hidden">
+<img alt="Alex Rivera Transformation" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLthjAVbBWdMR_E-SNELIqX-S7HgAIKCgcHUwfISC_5mvB4ea2oq6xZeC2wrcqfEwrKPiYwMuSPA_drwa8mgRQtD5KLu-mdF9B2-XbgQYerIkgjsBKMJp7J91-joAgbWvmUt6pxGUhaMjxQndxGn4na3zqEvyGyt9JD7hhj8-AOdUxODFf8bolAxi3X8aj_KPDEsBZrgnWVZQexocRc8D0CXThJBO1Y7hc1qztV_35zxmtS3Ij9PR33EBNFT">
+</div>
+<div class="p-6 space-y-2">
+<h3 class="font-headline-lg-mobile text-white uppercase italic">Alex Rivera</h3>
+<p class="text-primary font-bold text-xs uppercase tracking-widest">Muscle Definition</p>
+<p class="text-on-surface-variant text-sm">Lost 12kg and gained significant muscle definition in 4 months.</p>
+</div>
+</div>
+<!-- Card 2: Sarah Jenkins -->
+<div class="bg-surface-container border border-outline-variant rounded-xl overflow-hidden hover:border-primary transition-all group">
+<div class="aspect-video overflow-hidden">
+<img alt="Sarah Jenkins Transformation" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLt_qJLMG3Y7Ed13lnQCJsRsZaOgSj_IRuq2JV0vIvbkoQW1y5u5Y88JQOoAJlBMmjIg__u9343Q-OlPuT30sq-XNlDLfHfMzRJMRjqS6TDsgeeeP7kE_wzYxfMYCX0XeQ3d-5rorcbooUIzHRRAjm5rMeNFONeTURDtCExztTBi6bH5w2XAuUR9REsRhfLJqYz0AarUyeXsRp0tuSF2IVQzs1i324OOAcxbvM7iS8lHarCpMLoXou-hHBSn">
+</div>
+<div class="p-6 space-y-2">
+<h3 class="font-headline-lg-mobile text-white uppercase italic">Sarah Jenkins</h3>
+<p class="text-primary font-bold text-xs uppercase tracking-widest">Toned Physique</p>
+<p class="text-on-surface-variant text-sm">Achieved a toned physique and increased core strength by 40%.</p>
+</div>
+</div>
+<!-- Card 3: Michael Chen -->
+<div class="bg-surface-container border border-outline-variant rounded-xl overflow-hidden hover:border-primary transition-all group">
+<div class="aspect-video overflow-hidden">
+<img alt="Michael Chen Transformation" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLvG-GgFyw7V09lGDQ4ocY2njIjT7TEeIoMGtH7fzXfAwjHQnx5QIPj6MRKYpbR8CywUnkbVD-Sv3F7V1j7BceCEfB6HNZLNgZw1nEpiyFn8SY1bZ0ggwV1zd8lxahnqcmtBqnniyPVsUOj6Slke-72R8lhJxHq0GqF2UlVqmHSaRX7bEIqZnVsMr7kFF_LHLQ0QPYbT-h5Lu6LAd2Q9ISor8PGCNGqkRaca3gn_mjKpQcs9of5YhsJ037M">
+</div>
+<div class="p-6 space-y-2">
+<h3 class="font-headline-lg-mobile text-white uppercase italic">Michael Chen</h3>
+<p class="text-primary font-bold text-xs uppercase tracking-widest">Weight Loss</p>
+<p class="text-on-surface-variant text-sm">Dramatic weight loss of 25kg through consistent functional training.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. MEMBERSHIP PLANS -->
+<section class="py-stack-lg px-margin-desktop bg-surface" id="membership">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg uppercase italic mb-4">Choose Your Membership</h2>
+<p class="text-on-surface-variant">Simple, transparent pricing. No contracts, no shortcuts.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- 2 Months -->
+<div class="p-10 bg-surface-container border border-outline-variant rounded-xl flex flex-col items-center text-center transition-all hover:scale-[1.02]">
+<p class="font-label-sm text-on-surface-variant uppercase mb-6">Standard Access</p>
+<h3 class="font-headline-lg-mobile mb-4">2 Months</h3>
+<div class="flex items-baseline mb-8">
+<span class="text-2xl font-bold">৳</span>
+<span class="text-6xl font-black text-white italic">1000</span>
+</div>
+<ul class="space-y-3 mb-10 text-on-surface-variant text-sm w-full">
+<li class="border-b border-outline-variant/30 pb-2">Full Gym Access</li>
+<li class="border-b border-outline-variant/30 pb-2">Locker Facilities</li>
+<li class="pb-2">Orientation Session</li>
+</ul>
+<button class="w-full py-4 border border-on-surface text-on-surface uppercase font-label-sm rounded-xl hover:bg-on-surface hover:text-black transition-all">Join Now</button>
+</div>
+<!-- 4 Months (Popular) -->
+<div class="p-10 bg-surface-container border-2 border-primary rounded-xl flex flex-col items-center text-center relative transition-all hover:scale-[1.05] red-glow-hover">
+<div class="absolute -top-4 bg-primary text-black font-bold px-4 py-1 uppercase text-xs tracking-tighter rounded-full">Popular Choice</div>
+<p class="font-label-sm text-primary uppercase mb-6">Extended Progress</p>
+<h3 class="font-headline-lg-mobile mb-4">4 Months</h3>
+<div class="flex items-baseline mb-8">
+<span class="text-2xl font-bold">৳</span>
+<span class="text-6xl font-black text-white italic">1500</span>
+</div>
+<ul class="space-y-3 mb-10 text-on-surface-variant text-sm w-full">
+<li class="border-b border-outline-variant/30 pb-2">Full Gym Access</li>
+<li class="border-b border-outline-variant/30 pb-2">Locker &amp; Showers</li>
+<li class="border-b border-outline-variant/30 pb-2">1 Personal Session</li>
+<li class="pb-2">Diet Consultation</li>
+</ul>
+<button class="w-full py-4 bg-primary-container text-white uppercase font-label-sm rounded-xl transition-all active:scale-95">Join Now</button>
+</div>
+<!-- 12 Months (Best Value) -->
+<div class="p-10 bg-surface-container border border-outline-variant rounded-xl flex flex-col items-center text-center transition-all hover:scale-[1.02]">
+<p class="font-label-sm text-on-surface-variant uppercase mb-6">Elite Commitment</p>
+<h3 class="font-headline-lg-mobile mb-4">12 Months</h3>
+<div class="flex items-baseline mb-8">
+<span class="text-2xl font-bold">৳</span>
+<span class="text-6xl font-black text-white italic">2500</span>
+</div>
+<p class="text-xs text-primary font-bold uppercase mb-8">Best Value</p>
+<ul class="space-y-3 mb-10 text-on-surface-variant text-sm w-full">
+<li class="border-b border-outline-variant/30 pb-2">24/7 Support Entry</li>
+<li class="border-b border-outline-variant/30 pb-2">Full Locker Service</li>
+<li class="border-b border-outline-variant/30 pb-2">Free Guest Passes</li>
+<li class="pb-2">Advanced Transformation Plan</li>
+</ul>
+<button class="w-full py-4 border border-on-surface text-on-surface uppercase font-label-sm rounded-xl hover:bg-on-surface hover:text-black transition-all">Join Now</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. GYM GALLERY -->
+<section class="py-stack-lg bg-surface-container-lowest px-margin-desktop" id="gallery">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-center mb-12 gap-6">
+<h2 class="font-headline-lg text-headline-lg uppercase italic">Inside PowerSurge</h2>
+<button class="px-8 py-3 border border-outline-variant text-on-surface uppercase font-label-sm rounded-xl hover:border-primary transition-all">View Full Gallery</button>
+</div>
+<div class="bento-grid">
+<div class="col-span-12 md:col-span-8 h-80 overflow-hidden border border-outline-variant rounded-xl">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer" data-alt="Panoramic shot of the main weightlifting arena at PowerSurge Gym." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPmx48U-9tem7bAsnkcliiRdKazKiXecih3dem_9XMKxOlY2W-NJBPt2HsqB7kThH855vzTdUH1br-xqS1wqkXZXzZ3qWHLHZbY9c-WxuJhHm4kItbA0wtVPD6fchInk0xB140r7eY2t-tYZtii7tHif55_URAOSjcXSOvbiD2iAiZ0QgN1gmEaRdljE7bpgr9URtDkVgz_A7OuF6zwB_nU71K1gtn_BwPZrYGxVAjmBpS8hDTuEy0GUuOcExnaRaKlsRJaMgo-79b">
+</div>
+<div class="col-span-12 md:col-span-4 h-80 overflow-hidden border border-outline-variant rounded-xl">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer" data-alt="Close up of high-end cardio machines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6t84MH1MUWnyDOUVUfwfDZDjacX9rp6GIAayF8KswA6TdO8FOLpvXZ2G83PlpiE9s8g6XCpXTpOlhk8uQbrjGm7v2aZ40r8GbIkZgQsluF49FAX2Ho7dxPBFJDVuuQDa6MqGW6XkAY-p0fJdRSmQXooJL5HQL_v3me0mcckSbduJYR0Q0dkjVcHFyioOotlpqvOttM1rN_CcSc2DEAFWrhD4kgC5ztBfz2ezAl5-BxfRCAqXuAJwghvVpRG7DO6-V3RNVPt1qEt48">
+</div>
+<div class="col-span-12 md:col-span-4 h-64 overflow-hidden border border-outline-variant rounded-xl">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer" data-alt="A focused gym member training with heavy iron dumbbells." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTBDKvbj3IeT-W4Wd11laEtlBkN9SQqNNPmgjIFWRsq0ORf8Nle6tGri5_xqDc1iwpGX4A_Q75-DIgQwAjlJc7W3XaxnEQV7Bq5NsYx3_XFl9No2gddnduQFd3U34fyJijHTmJHdHMBX-ZK-CjUQFDW_0u1FwYytaCajEWr67ZLbANglGX9RX7dUAnoK7fKXb8zurfKQlFhteBP6VAoM4YLYBtUOy5yEziuIyN6UToI7U1kNopolAEmgIXznyJGnSmDt4VspTeDKRh">
+</div>
+<div class="col-span-12 md:col-span-4 h-64 overflow-hidden border border-outline-variant rounded-xl">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer" data-alt="The reception area of PowerSurge Gym." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMz2L8kklwjMHrKM4nfo3nTO8jiPxWlj-vncfMtrntaRzr3thwD_A6wCDJdirBvC0NW4XhwyaNYn6x259foJjZBYYtp8_ha4zvtMu5Q8bLKjfN1UnpzTxOu-gwOU5Esc20NiCg2hTkic97DGvBEivviV1FycBXRHp5kvCScyntL5LXQmrBPuDbBrPNYUN5D4r0k1WyQqC6qFiu-ltSWK0aEdAlFQPJBuEEnELQK31ggXcFn1Vm7ZVqBPaZT6XMMaOfadfkJ5r9mdOl">
+</div>
+<div class="col-span-12 md:col-span-4 h-64 overflow-hidden border border-outline-variant rounded-xl">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer" data-alt="Heavy squat racks and olympic barbells in a dedicated strength zone." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGfbtt8TiTuAQilhGGa7MWYYpMo6zL9FlibIlUzYPLvwgVvRfev4Jy9PQWw-IwI-uq2Zm1SWtylVHYTI0EROcEKaBVp4RV3lKjvy5ycCMF1efEgazahYUvvgJ8XX0DCrvkOeO-I0Vm9imQsx9qywqWlQfEXmqs7q0vwtPCm5Bh6oZZmMXRPHl0Tkg4Lef1cUNhkhIgM8TUt9xJj6vPyH9kr26LC15UjPC1otFOgATAZFtfuYw01AtU50z7eBZ_fE0N_Xn5we2GW0Kv">
+</div>
+</div>
+</div>
+</section>
+<!-- 8. TRAINERS -->
+<section class="py-stack-lg px-margin-desktop" id="trainers">
+<div class="max-w-container-max mx-auto text-center">
+<h2 class="font-headline-lg text-headline-lg uppercase italic mb-16">Meet Our Trainers</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="space-y-4 group">
+<div class="aspect-[3/4] bg-surface-container overflow-hidden border border-outline-variant rounded-xl grayscale group-hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Rifat Ahmed - Strength Coach" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkOWghDelTuAiRiEiDfcNnlALX9_V146_z-9KKk1nwT_0omYBmaGBuk3lv6WDJxE6KLTeSAxrmKWWdII7iZhx2toDxSyTqr6u_82mKKeZds45oKMRYLkXFGaorrXfj_Rf3LxGYYmzvfk_sPpl_hHVWGpKN2L2MGOY307mIJhmP3VgqvkIQ4drydN2DCJvWOd79LKXUZki8owHfpgkJ2pDxkwStwUFSYzU-PHJ18Fu3C6cCX7XtFqGabqTqJlnXAcVPXSbchJI3BkhF">
+</div>
+<div>
+<h3 class="font-headline-lg-mobile uppercase italic">Rifat Ahmed</h3>
+<p class="text-primary text-xs font-bold uppercase tracking-widest">Strength Coach</p>
+<p class="text-on-surface-variant text-xs mt-1">8+ Years Experience</p>
+</div>
+<div class="flex justify-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm cursor-pointer hover:text-primary">qr_code_2</span>
+<span class="material-symbols-outlined text-sm cursor-pointer hover:text-primary">photo_camera</span>
+</div>
+</div>
+<div class="space-y-4 group">
+<div class="aspect-[3/4] bg-surface-container overflow-hidden border border-outline-variant rounded-xl grayscale group-hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Sultana Kamal - Fat Loss Expert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqs6L_zEpOrXtWfMseR1wpO0wiWPvLdLTjY0eOcJixLO1HlKyxDUUqd7EyLkJ5wkjdKlXeWDG6q4pn0Sb7kqyNRZJB_KiByNex2u0LMzJIbXTXYZn2Wn17IifsS6JQJDuuNHObTZgCfMnElP4eDD9ttlgMzxDOqKDOPlnZxbFasj5KvZTMKNLfVTKXrnZJnjVQOljSqcENSif1lUsqRNpcowDJ352qlBuW_Dri5nG0ZNkCUlJ6W4GzXbOI9Cb55xdL7y7M5Dh2ur5P">
+</div>
+<div>
+<h3 class="font-headline-lg-mobile uppercase italic">Sultana Kamal</h3>
+<p class="text-primary text-xs font-bold uppercase tracking-widest">Fat Loss Expert</p>
+<p class="text-on-surface-variant text-xs mt-1">5+ Years Experience</p>
+</div>
+<div class="flex justify-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm cursor-pointer hover:text-primary">qr_code_2</span>
+<span class="material-symbols-outlined text-sm cursor-pointer hover:text-primary">photo_camera</span>
+</div>
+</div>
+<div class="space-y-4 group">
+<div class="aspect-[3/4] bg-surface-container overflow-hidden border border-outline-variant rounded-xl grayscale group-hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Asif Khan - Hypertrophy Specialist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVqbRyeRQfSHjhIFl0EwNNyl0T3a0ytZ0zMyB4DiNqq8kgkki06oil6nT8SXWBz26YRck0C5-CZgS8w68BOE7BToAvZ7K0PF9jfWBVn-Vs9P06w6DWJgagk2qNzXiMyAr_LcK82eJm2DjBAQWbys3Fxb5EsvdnIMo3snFYj7Y8mRaqFs_ubcW19wnNAr4LZWx615WQ1GPwel6ixPII-JqDAcmPfeUTDXrMKmbeJA5Wh9CXEsnpmlEaE3XPLeUU2x8G6iLkthrD3b3V">
+</div>
+<div>
+<h3 class="font-headline-lg-mobile uppercase italic">Asif Khan</h3>
+<p class="text-primary text-xs font-bold uppercase tracking-widest">Hypertrophy Specialist</p>
+<p class="text-on-surface-variant text-xs mt-1">10+ Years Experience</p>
+</div>
+<div class="flex justify-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm cursor-pointer hover:text-primary">qr_code_2</span>
+<span class="material-symbols-outlined text-sm cursor-pointer hover:text-primary">photo_camera</span>
+</div>
+</div>
+<div class="space-y-4 group">
+<div class="aspect-[3/4] bg-surface-container overflow-hidden border border-outline-variant rounded-xl grayscale group-hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Tanvir Hossain - HIIT Coach" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm_ZE6SmZYkEbSfFZUFr6hmPNkm6FSbujlkYG8NhBlpVY5hnMDcB7R5V9hMo4Gu5OFsUzVawak0-U5dW2VW-DFiXRioipYeNSfwIMGqAj54oQM_0DnEw7hqnGU3wZVlstSg1HvoTfzpaD4BqG5N4XC3H2tWp5KuUDAbrEc8DUfAsT5cUozhwObgWufugXa0cUq3Q9KGI0OAl6t-81khpnYtrEPFA9l8zNHLMLp8kJwytgM0pjeHH1qhTNKTSi0BCbd-lRcHC-fDQnf">
+</div>
+<div>
+<h3 class="font-headline-lg-mobile uppercase italic">Tanvir Hossain</h3>
+<p class="text-primary text-xs font-bold uppercase tracking-widest">HIIT Coach</p>
+<p class="text-on-surface-variant text-xs mt-1">6+ Years Experience</p>
+</div>
+<div class="flex justify-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm cursor-pointer hover:text-primary">qr_code_2</span>
+<span class="material-symbols-outlined text-sm cursor-pointer hover:text-primary">photo_camera</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. HOW IT WORKS -->
+<section class="py-stack-lg bg-surface-container-lowest px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 relative">
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-[1px] bg-outline-variant -z-0"></div>
+<div class="relative z-10 bg-surface-container-lowest p-6 text-center rounded-xl">
+<div class="w-16 h-16 bg-primary-container text-white flex items-center justify-center font-bold text-2xl mb-6 mx-auto italic rounded-xl">01</div>
+<h3 class="font-headline-lg-mobile uppercase mb-2">Choose Plan</h3>
+<p class="text-on-surface-variant text-sm">Select the membership that fits your mission.</p>
+</div>
+<div class="relative z-10 bg-surface-container-lowest p-6 text-center rounded-xl">
+<div class="w-16 h-16 bg-primary-container text-white flex items-center justify-center font-bold text-2xl mb-6 mx-auto italic rounded-xl">02</div>
+<h3 class="font-headline-lg-mobile uppercase mb-2">Visit Gym</h3>
+<p class="text-on-surface-variant text-sm">Come to Mirpur-2 for your activation.</p>
+</div>
+<div class="relative z-10 bg-surface-container-lowest p-6 text-center rounded-xl">
+<div class="w-16 h-16 bg-primary-container text-white flex items-center justify-center font-bold text-2xl mb-6 mx-auto italic rounded-xl">03</div>
+<h3 class="font-headline-lg-mobile uppercase mb-2">Start Training</h3>
+<p class="text-on-surface-variant text-sm">Execute your routine and see results.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 11. LOCATION -->
+<section class="py-stack-lg px-margin-desktop bg-surface-container-lowest" id="contact">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
+<div class="h-[450px] bg-surface-container border border-outline-variant relative overflow-hidden rounded-xl">
+<div class="w-full h-full bg-cover bg-center" data-location="Mirpur-2, Dhaka" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA_UELBb-xyt3V5sXpWZfhKQytFkj3MmsfvCOubCNUOK4ujRsWEBy2e37ta1nNlE0MrgUqCpdHv-lcklDy2q0KDhyAk5Ki509M2ambqoCKupA65pVwT-aVcDivTsJjjWhT4LUiOF7TyYDgjKJWxg7TL51Y4k-rwBvuzIJJKCSqffPcQfQods_v-LBtwPcRceaTmvDXlBvDYCkRa3ApnB-v_Ao6tLulQnsOXYF8XucBXJ0FmbiGzaqZksxsQpcUW9wPnFD2yVlCTD8iY')">
+<div class="absolute inset-0 bg-primary/10 pointer-events-none"></div>
+</div>
+<div class="absolute bottom-6 left-6 p-4 bg-black/80 backdrop-blur-md border border-primary/50 rounded-lg">
+<p class="font-bold text-primary">PowerSurge Gym HQ</p>
+<p class="text-xs">Mirpur-2, Dhaka, Bangladesh</p>
+</div>
+</div>
+<div class="space-y-stack-md flex flex-col justify-center">
+<h2 class="font-headline-lg text-headline-lg uppercase italic mb-6">Locate Intensity</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<div>
+<p class="font-bold uppercase text-xs tracking-widest text-on-surface-variant">Address</p>
+<p class="font-body-md">Road 4, Block C, Mirpur-2 (Near Stadium), Dhaka</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<div>
+<p class="font-bold uppercase text-xs tracking-widest text-on-surface-variant">Operating Hours</p>
+<p class="font-body-md">Mon - Sun: 7:00 AM – 11:00 PM</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">call</span>
+<div>
+<p class="font-bold uppercase text-xs tracking-widest text-on-surface-variant">Phone</p>
+<p class="font-body-md">+880 1234-567890</p>
+</div>
+</div>
+</div>
+<div class="pt-8">
+<button class="px-8 py-4 bg-primary-container text-white font-label-sm uppercase rounded-xl red-glow-hover flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">directions</span> Get Directions
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- 12. FAQ -->
+<section class="py-stack-lg px-margin-desktop">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg uppercase italic text-center mb-12">Frequently Asked</h2>
+<div class="space-y-4">
+<details class="group bg-surface-container border border-outline-variant rounded-xl" open="">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<span class="font-bold uppercase italic tracking-tighter">Do beginners join?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant text-sm">
+                        Absolutely. 60% of our new members are beginners. We provide an initial orientation to ensure you use the equipment safely and effectively.
+                    </div>
+</details>
+<details class="group bg-surface-container border border-outline-variant rounded-xl">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<span class="font-bold uppercase italic tracking-tighter">Are trainers available?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant text-sm">
+                        Our floor trainers are always present to help with form. We also offer dedicated one-on-one personal training for high-performance results.
+                    </div>
+</details>
+<details class="group bg-surface-container border border-outline-variant rounded-xl">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<span class="font-bold uppercase italic tracking-tighter">Is there parking?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant text-sm">
+                        Yes, we have designated secure bike and car parking spaces available for all members directly in front of the facility.
+                    </div>
+</details>
+<details class="group bg-surface-container border border-outline-variant rounded-xl">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<span class="font-bold uppercase italic tracking-tighter">Can women join?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant text-sm">
+                        Yes, PowerSurge is a co-ed gym with a respectful, professional environment. We have dedicated female trainers and changing rooms.
+                    </div>
+</details>
+</div>
+</div>
+</section>
+<!-- 13. FINAL CTA -->
+<section class="relative py-32 px-margin-desktop overflow-hidden text-center">
+<div class="absolute inset-0 -z-10">
+<div class="absolute inset-0 bg-black/70 z-10"></div>
+<img class="w-full h-full object-cover grayscale brightness-50" data-alt="High-energy gym action shot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABW8QmoljhQN1-P4GDZP0Lhuu6YFsuTqq_69iuFfJ4kv95brO3_nA8tF3n9MQT-eB6D_IZxV_g-PLu4_Vkq2y4glX17cdkuQhCatnxsQdVoQvKV7eVFekEG1z76_NmTgZXJ2R-Azm29nvdMmF-B7NiAhLU2MSOWfM1xr2HVuMGucG0SbqaJo1lJdoVaOk6PXU9XGdopNnGISu4exy3GffEYtgJ3QpPz4fqZI_4rcT0eMgZtfla9Hdn358aLE1kvKjkr48_LvV2iFEL">
+</div>
+<div class="relative z-20 max-w-2xl mx-auto space-y-8">
+<h2 class="font-headline-xl text-headline-xl text-white uppercase italic">Ready To Become Stronger?</h2>
+<p class="font-body-md text-on-surface-variant">Join PowerSurge Today and start your high-performance evolution in Mirpur-2.</p>
+<div class="flex flex-wrap justify-center gap-6 pt-8">
+<button class="px-12 py-5 bg-primary-container text-white font-label-sm uppercase text-xl rounded-xl red-glow-hover transition-all active:scale-95">Join Now</button>
+<button class="px-12 py-5 border border-white text-white font-label-sm uppercase text-xl rounded-xl hover:bg-white hover:text-black transition-all">Call Us</button>
+</div>
+</div>
+</section>
+</main>
+<!-- 14. FOOTER -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-stack-lg max-w-container-max mx-auto">
+<div class="space-y-6">
+<div class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary italic uppercase">PowerSurge Gym</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">Engineered for Intensity. The premier training destination in Mirpur-2 for those who demand real progress.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 border border-outline-variant flex items-center justify-center rounded-xl hover:border-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">qr_code_2</span>
+</a>
+<a class="w-10 h-10 border border-outline-variant flex items-center justify-center rounded-xl hover:border-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold uppercase text-xs tracking-widest text-primary mb-6">Quick Links</h4>
+<ul class="space-y-3 text-sm text-on-surface-variant">
+<li class=""><a class="hover:text-primary transition-colors" href="#">Home</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#about">About Us</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#membership">Membership</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#trainers">Our Trainers</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#contact">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold uppercase text-xs tracking-widest text-primary mb-6">Operating Hours</h4>
+<ul class="space-y-3 text-sm text-on-surface-variant">
+<li class="flex justify-between"><span class="">Mon - Sat:</span> <span class="">7AM - 11PM</span></li>
+<li class="flex justify-between"><span class="">Sunday:</span> <span class="">7AM - 11PM</span></li>
+<li class="pt-4 text-xs italic">Open during all public holidays.</li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold uppercase text-xs tracking-widest text-primary mb-6">Contact Info</h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-sm">location_on</span>
+<span class="">Road 4, Block C, Mirpur-2, Dhaka</span>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-sm">call</span>
+<span class="">+880 1234-567890</span>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-sm">mail</span>
+<span class="">info@powersurgegym.com</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="px-margin-desktop py-6 border-t border-outline-variant/30 text-center text-xs text-on-surface-variant uppercase tracking-widest">
+        © 2024 PowerSurge Gym. Engineered for Intensity.
+    </div>
+</footer>
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            const target = document.querySelector(targetId);
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
+    window.addEventListener('scroll', () => {
+        const header = document.querySelector('header');
+        if (window.scrollY > 50) {
+            header.classList.add('bg-black/95');
+        } else {
+            header.classList.remove('bg-black/95');
+        }
+    });
+</script>
+
+
+</body></html>

@@ -1,33 +1,29 @@
 import type { Metadata } from "next";
-import { Bebas_Neue, Syne, Plus_Jakarta_Sans } from "next/font/google";
+import { Space_Grotesk, Inter } from "next/font/google";
 import "./globals.css";
 
-const bebasNeue = Bebas_Neue({
-  weight: "400",
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  variable: "--font-bebas",
+  variable: "--font-space-grotesk",
+  weight: ["300", "400", "500", "600", "700"],
 });
 
-const syne = Syne({
+const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-syne",
-});
-
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  variable: "--font-jakarta",
+  variable: "--font-geist",
+  weight: ["100", "300", "400", "500", "600", "700", "800", "900"],
 });
 
 export const metadata: Metadata = {
-  title: "PowerSurge Gym & Health Club | Mirpur-2, Dhaka",
+  title: "PowerSurge Gym | Mirpur-2 High Performance Fitness",
   description:
-    "PowerSurge Gym & Health Club in Mirpur-2, Dhaka. Premium raw-industrial fitness center with modern strength equipment, certified coaches, and affordable memberships starting from ৳1,000.",
+    "PowerSurge Gym in Mirpur-2, Dhaka. High performance fitness center with modern strength equipment, certified coaches, and affordable memberships starting from ৳1,000.",
   keywords: [
     "Gym Mirpur 2",
     "Fitness Club Dhaka",
     "PowerSurge Gym",
     "Bodybuilding Bangladesh",
-    "Personal Training Mirpur",
+    "High Performance Fitness",
   ],
 };
 
@@ -37,12 +33,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${bebasNeue.variable} ${syne.variable} ${plusJakartaSans.variable}`}
-    >
-      <body className="bg-bg-dark text-text-main font-body antialiased selection:bg-primary-volt selection:text-bg-dark">
-        <div className="grid-overlay" />
+    <html lang="en" className={`dark ${spaceGrotesk.variable} ${inter.variable}`}>
+      <body className="bg-background text-on-surface font-body antialiased selection:bg-primary selection:text-white">
         {children}
       </body>
     </html>
