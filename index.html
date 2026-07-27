@@ -1,0 +1,2680 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PowerSurge Gym & Health Club | Mirpur-2, Dhaka</title>
+  <meta name="description"
+    content="PowerSurge Gym & Health Club in Mirpur-2, Dhaka. Premium raw-industrial fitness center with modern strength equipment, certified coaches, and affordable memberships starting from ৳1,000." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       POWER SURGE DESIGN SYSTEM - DARK INDUSTRIAL CYBER-PERFORMANCE AESTHETIC
+       ========================================================================== */
+    :root {
+      --bg-dark: #07080A;
+      --bg-surface: #0E1017;
+      --bg-card: #131622;
+      --bg-card-hover: #1A1E2D;
+
+      --primary-volt: #CCFF00;
+      --primary-volt-glow: rgba(204, 255, 0, 0.3);
+      --primary-volt-dark: #9ECA00;
+
+      --accent-flame: #FF3B30;
+      --accent-orange: #FF6B00;
+      --accent-cyan: #00F0FF;
+
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-highlight: rgba(204, 255, 0, 0.35);
+      --border-glow: 0 0 15px rgba(204, 255, 0, 0.2);
+
+      --text-main: #FFFFFF;
+      --text-muted: #94A3B8;
+      --text-dim: #64748B;
+
+      --font-display: 'Bebas Neue', sans-serif;
+      --font-accent: 'Syne', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-xl: 28px;
+
+      --transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      --shadow-card: 0 15px 35px -10px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Reset & Base Elements */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--font-body);
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(204, 255, 0, 0.06), transparent),
+        radial-gradient(circle at 10% 40%, rgba(0, 240, 255, 0.03) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(255, 59, 48, 0.03) 0%, transparent 40%);
+      background-attachment: fixed;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--bg-dark);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #1E2333;
+      border-radius: 5px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--primary-volt);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    /* Grid Overlay Visual Effect */
+    .grid-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Utility Layout Classes */
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .section-padding {
+      padding: 110px 0;
+    }
+
+    @media (max-width: 768px) {
+      .section-padding {
+        padding: 70px 0;
+      }
+    }
+
+    /* Typography Utilities */
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 16px;
+      border-radius: 100px;
+      background: rgba(204, 255, 0, 0.08);
+      border: 1px solid rgba(204, 255, 0, 0.25);
+      color: var(--primary-volt);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      box-shadow: 0 0 15px rgba(204, 255, 0, 0.1);
+    }
+
+    .section-tag::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      background: var(--primary-volt);
+      border-radius: 50%;
+      box-shadow: 0 0 8px var(--primary-volt);
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(40px, 6vw, 64px);
+      letter-spacing: 1.5px;
+      line-height: 0.98;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 17px;
+      max-width: 640px;
+      margin-bottom: 56px;
+      line-height: 1.65;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    .text-center .section-subtitle {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .text-gradient {
+      background: linear-gradient(135deg, #FFFFFF 20%, var(--primary-volt) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Buttons & Interactive Elements */
+    .btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 32px;
+      border-radius: var(--radius-md);
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 0.5px;
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .btn-volt {
+      background: var(--primary-volt);
+      color: #07080A;
+      box-shadow: 0 4px 25px var(--primary-volt-glow);
+    }
+
+    .btn-volt::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+      transition: 0.5s;
+    }
+
+    .btn-volt:hover::before {
+      left: 100%;
+    }
+
+    .btn-volt:hover {
+      background: #d8ff26;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 35px rgba(204, 255, 0, 0.45);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.04);
+      color: #FFF;
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(12px);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--border-highlight);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    }
+
+    .btn-sm {
+      padding: 10px 20px;
+      font-size: 13px;
+    }
+
+    /* Live Open/Closed Status Badge */
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 100px;
+      background: rgba(14, 16, 23, 0.8);
+      border: 1px solid var(--border-subtle);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10B981;
+      box-shadow: 0 0 10px #10B981;
+      animation: pulse-green 2s infinite;
+    }
+
+    @keyframes pulse-green {
+      0% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+      }
+
+      70% {
+        box-shadow: 0 0 0 8px rgba(16, 185, 129, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+      }
+    }
+
+    /* ==========================================================================
+       HEADER & STICKY NAVIGATION
+       ========================================================================== */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 22px 0;
+      transition: var(--transition);
+    }
+
+    .header.scrolled {
+      padding: 14px 0;
+      background: rgba(7, 8, 10, 0.88);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border-subtle);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    }
+
+    .header-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-display);
+      font-size: 30px;
+      letter-spacing: 1px;
+      color: #FFF;
+    }
+
+    .logo-icon {
+      width: 38px;
+      height: 38px;
+      background: var(--primary-volt);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #07080A;
+      font-weight: 900;
+      font-size: 20px;
+      transform: skewX(-12deg);
+      box-shadow: 0 0 15px var(--primary-volt-glow);
+    }
+
+    .logo-text span {
+      color: var(--primary-volt);
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+    }
+
+    .nav-link {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-muted);
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--primary-volt);
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--primary-volt);
+      border-radius: 2px;
+      box-shadow: 0 0 8px var(--primary-volt);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      color: #FFF;
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    @media (max-width: 992px) {
+      .nav-menu {
+        position: fixed;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: var(--bg-surface);
+        border-bottom: 1px solid var(--border-subtle);
+        flex-direction: column;
+        padding: 36px 0;
+        gap: 24px;
+        transform: translateY(-160%);
+        transition: var(--transition);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
+      }
+
+      .nav-menu.open {
+        transform: translateY(0);
+      }
+
+      .mobile-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .header-actions .btn-call,
+      .header-actions .status-pill {
+        display: none;
+      }
+    }
+
+    /* ==========================================================================
+       SECTION 1 — HERO
+       ========================================================================== */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 140px;
+      padding-bottom: 90px;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+    }
+
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.28) contrast(1.15) saturate(1.1);
+    }
+
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background:
+        linear-gradient(180deg, rgba(7, 8, 10, 0.7) 0%, rgba(7, 8, 10, 0.95) 85%, var(--bg-dark) 100%),
+        radial-gradient(circle at 75% 30%, rgba(204, 255, 0, 0.08), transparent 50%);
+    }
+
+    .hero-content {
+      max-width: 840px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .location-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 18px;
+      background: rgba(204, 255, 0, 0.06);
+      border: 1px solid rgba(204, 255, 0, 0.25);
+      border-radius: 100px;
+      color: var(--primary-volt);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 28px;
+      backdrop-filter: blur(10px);
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(52px, 8.5vw, 92px);
+      line-height: 0.92;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+      text-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+    }
+
+    .hero-subtitle {
+      font-size: clamp(17px, 2.2vw, 21px);
+      color: var(--text-muted);
+      margin-bottom: 44px;
+      line-height: 1.65;
+      max-width: 720px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 64px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 28px;
+      padding-top: 36px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .stat-item {
+      background: rgba(19, 22, 34, 0.4);
+      padding: 16px 20px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(10px);
+      transition: var(--transition);
+    }
+
+    .stat-item:hover {
+      border-color: var(--border-highlight);
+      transform: translateY(-4px);
+    }
+
+    .stat-item h3 {
+      font-family: var(--font-display);
+      font-size: clamp(34px, 4vw, 46px);
+      color: var(--primary-volt);
+      line-height: 1;
+      margin-bottom: 4px;
+      text-shadow: 0 0 15px rgba(204, 255, 0, 0.2);
+    }
+
+    .stat-item p {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      animation: bounce 2.2s infinite;
+      z-index: 2;
+    }
+
+    @keyframes bounce {
+
+      0%,
+      20%,
+      50%,
+      80%,
+      100% {
+        transform: translate(-50%, 0);
+      }
+
+      40% {
+        transform: translate(-50%, -10px);
+      }
+
+      60% {
+        transform: translate(-50%, -5px);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+    }
+
+    /* ==========================================================================
+       SECTION 2 — WHY POWERSURGE?
+       ========================================================================== */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .feature-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 36px 32px;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .feature-card::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 120px;
+      height: 120px;
+      background: radial-gradient(circle, rgba(204, 255, 0, 0.05) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .feature-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-highlight);
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-card), var(--border-glow);
+    }
+
+    .feature-icon-wrapper {
+      width: 60px;
+      height: 60px;
+      background: rgba(204, 255, 0, 0.08);
+      border: 1px solid rgba(204, 255, 0, 0.25);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 0 15px rgba(204, 255, 0, 0.1);
+      transition: var(--transition);
+    }
+
+    .feature-card:hover .feature-icon-wrapper {
+      background: var(--primary-volt);
+      color: #07080A;
+      transform: scale(1.08) rotate(-4deg);
+    }
+
+    .feature-card h3 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      letter-spacing: -0.3px;
+    }
+
+    .feature-card p {
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    @media (max-width: 992px) {
+      .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 576px) {
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ==========================================================================
+       SECTION 3 — FITNESS GOALS (WITH CATEGORY FILTER TABS)
+       ========================================================================== */
+    .filter-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 44px;
+    }
+
+    .filter-btn {
+      padding: 10px 22px;
+      border-radius: 100px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--primary-volt);
+      color: #07080A;
+      border-color: var(--primary-volt);
+      box-shadow: 0 0 20px var(--primary-volt-glow);
+    }
+
+    .goals-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .goal-card {
+      position: relative;
+      height: 380px;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .goal-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.65s ease;
+      filter: brightness(0.7) contrast(1.1);
+    }
+
+    .goal-tag {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      padding: 6px 12px;
+      border-radius: 100px;
+      background: rgba(7, 8, 10, 0.85);
+      border: 1px solid var(--border-highlight);
+      color: var(--primary-volt);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      backdrop-filter: blur(8px);
+      z-index: 2;
+    }
+
+    .goal-card-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(7, 8, 10, 0.1) 20%, rgba(7, 8, 10, 0.95) 90%);
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      transition: var(--transition);
+      z-index: 1;
+    }
+
+    .goal-card h3 {
+      font-family: var(--font-display);
+      font-size: 34px;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+      text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .goal-card p {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+
+    .goal-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--primary-volt);
+      font-weight: 800;
+      font-size: 14px;
+      transition: var(--transition);
+    }
+
+    .goal-card:hover {
+      border-color: var(--border-highlight);
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-card), var(--border-glow);
+    }
+
+    .goal-card:hover img {
+      transform: scale(1.1);
+      filter: brightness(0.85) contrast(1.15);
+    }
+
+    .goal-card:hover .goal-arrow {
+      gap: 14px;
+      color: #FFF;
+    }
+
+    @media (max-width: 992px) {
+      .goals-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 576px) {
+      .goals-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ==========================================================================
+       SECTION 4 — ABOUT US
+       ========================================================================== */
+    .about-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .about-image-wrapper {
+      position: relative;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-card);
+    }
+
+    .about-image-wrapper img {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      filter: contrast(1.1);
+    }
+
+    .about-badge {
+      position: absolute;
+      bottom: 30px;
+      right: 30px;
+      background: rgba(14, 16, 23, 0.92);
+      border: 1px solid var(--border-highlight);
+      backdrop-filter: blur(16px);
+      padding: 24px 28px;
+      border-radius: var(--radius-lg);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+    }
+
+    .about-badge h4 {
+      font-family: var(--font-display);
+      font-size: 32px;
+      color: var(--primary-volt);
+      line-height: 1;
+      margin-bottom: 2px;
+    }
+
+    .about-badge p {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .about-story {
+      color: var(--text-muted);
+      font-size: 17px;
+      margin-bottom: 36px;
+      line-height: 1.75;
+    }
+
+    .achievements-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-bottom: 40px;
+    }
+
+    .achievement-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 15px;
+      background: rgba(255, 255, 255, 0.03);
+      padding: 14px 20px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      transition: var(--transition);
+    }
+
+    .achievement-item:hover {
+      border-color: var(--border-highlight);
+      background: rgba(204, 255, 0, 0.04);
+    }
+
+    .achievement-item span {
+      color: var(--primary-volt);
+      font-weight: 900;
+      font-size: 18px;
+    }
+
+    @media (max-width: 992px) {
+      .about-split {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+
+      .about-image-wrapper img {
+        height: 380px;
+      }
+    }
+
+    /* ==========================================================================
+       SECTION 5 — MEMBERSHIP PLANS
+       ========================================================================== */
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .plan-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 44px 36px;
+      position: relative;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .plan-card:hover {
+      border-color: rgba(255, 255, 255, 0.25);
+      transform: translateY(-8px);
+    }
+
+    .plan-card.popular {
+      background: linear-gradient(180deg, #1C2030 0%, var(--bg-card) 100%);
+      border: 2px solid var(--primary-volt);
+      box-shadow: 0 15px 50px rgba(204, 255, 0, 0.2);
+    }
+
+    .plan-badge {
+      position: absolute;
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--primary-volt);
+      color: #07080A;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 6px 18px;
+      border-radius: 100px;
+      box-shadow: 0 0 15px var(--primary-volt-glow);
+    }
+
+    .plan-duration {
+      font-family: var(--font-display);
+      font-size: 36px;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+
+    .plan-price {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      margin-bottom: 28px;
+    }
+
+    .plan-price .currency {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--primary-volt);
+    }
+
+    .plan-price .amount {
+      font-family: var(--font-display);
+      font-size: 64px;
+      line-height: 1;
+      color: #FFF;
+    }
+
+    .plan-price .per-month {
+      font-size: 13px;
+      color: var(--primary-volt);
+      font-weight: 700;
+      margin-left: auto;
+      background: rgba(204, 255, 0, 0.1);
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+
+    .plan-features {
+      margin-bottom: 36px;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 28px;
+      flex-grow: 1;
+    }
+
+    .plan-features li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text-muted);
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+
+    .plan-features li svg {
+      color: var(--primary-volt);
+      flex-shrink: 0;
+    }
+
+    .plan-no-hidden {
+      text-align: center;
+      margin-top: 20px;
+      color: var(--text-dim);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    @media (max-width: 992px) {
+      .plans-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto;
+        gap: 44px;
+      }
+    }
+
+    /* ==========================================================================
+       SECTION 6 — GYM GALLERY
+       ========================================================================== */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+
+    .gallery-item {
+      position: relative;
+      height: 280px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+      filter: brightness(0.85);
+    }
+
+    .gallery-item-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 30%, rgba(7, 8, 10, 0.92) 100%);
+      padding: 24px;
+      display: flex;
+      align-items: flex-end;
+      transition: var(--transition);
+    }
+
+    .gallery-item-title {
+      font-family: var(--font-display);
+      font-size: 26px;
+      letter-spacing: 1px;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.1);
+      filter: brightness(1);
+    }
+
+    @media (max-width: 768px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 576px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ==========================================================================
+       SECTION 7 — TRAINERS
+       ========================================================================== */
+    .trainers-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .trainer-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .trainer-card:hover {
+      border-color: var(--border-highlight);
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .trainer-photo {
+      height: 350px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .trainer-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: contrast(1.08);
+      transition: transform 0.6s ease;
+    }
+
+    .trainer-card:hover .trainer-photo img {
+      transform: scale(1.08);
+    }
+
+    .trainer-info {
+      padding: 28px;
+    }
+
+    .trainer-name {
+      font-family: var(--font-display);
+      font-size: 32px;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .trainer-specialty {
+      color: var(--primary-volt);
+      font-weight: 800;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    .trainer-exp {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .trainer-socials {
+      display: flex;
+      gap: 12px;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 18px;
+    }
+
+    .trainer-socials a {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 700;
+      transition: var(--transition);
+    }
+
+    .trainer-socials a:hover {
+      background: var(--primary-volt);
+      color: #07080A;
+    }
+
+    @media (max-width: 992px) {
+      .trainers-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 576px) {
+      .trainers-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ==========================================================================
+       SECTION 8 — HOW IT WORKS
+       ========================================================================== */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+      position: relative;
+    }
+
+    .step-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 48px 36px;
+      text-align: center;
+      position: relative;
+      transition: var(--transition);
+    }
+
+    .step-card:hover {
+      border-color: var(--border-highlight);
+      transform: translateY(-6px);
+    }
+
+    .step-number {
+      width: 68px;
+      height: 68px;
+      background: rgba(204, 255, 0, 0.08);
+      border: 2px solid var(--primary-volt);
+      color: var(--primary-volt);
+      font-family: var(--font-display);
+      font-size: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 28px;
+      box-shadow: 0 0 20px rgba(204, 255, 0, 0.15);
+    }
+
+    .step-card h3 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .step-card p {
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ==========================================================================
+       SECTION 9 — TESTIMONIALS
+       ========================================================================== */
+    .testimonials-wrapper {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 60px 48px;
+      max-width: 920px;
+      margin: 0 auto;
+      position: relative;
+      box-shadow: var(--shadow-card);
+    }
+
+    .testimonial-slide {
+      display: none;
+      text-align: center;
+    }
+
+    .testimonial-slide.active {
+      display: block;
+      animation: fadeIn 0.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .stars {
+      color: var(--primary-volt);
+      font-size: 22px;
+      margin-bottom: 24px;
+      letter-spacing: 2px;
+    }
+
+    .review-text {
+      font-size: 20px;
+      line-height: 1.7;
+      color: #FFF;
+      font-style: italic;
+      margin-bottom: 36px;
+    }
+
+    .member-info {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    .member-photo {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--primary-volt);
+      box-shadow: 0 0 15px rgba(204, 255, 0, 0.2);
+    }
+
+    .member-details h4 {
+      font-weight: 800;
+      font-size: 18px;
+    }
+
+    .member-details p {
+      color: var(--primary-volt);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .carousel-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      margin-top: 36px;
+    }
+
+    .carousel-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      color: #FFF;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      transition: var(--transition);
+    }
+
+    .carousel-btn:hover {
+      background: var(--primary-volt);
+      color: #07080A;
+      border-color: var(--primary-volt);
+    }
+
+    /* ==========================================================================
+       SECTION 10 — LOCATION
+       ========================================================================== */
+    .location-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 44px;
+      align-items: stretch;
+    }
+
+    .map-container {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      min-height: 420px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      filter: invert(92%) hue-rotate(180deg) contrast(1.2);
+    }
+
+    .location-details {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 44px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .info-block {
+      margin-bottom: 28px;
+    }
+
+    .info-block h4 {
+      color: var(--primary-volt);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 8px;
+      font-weight: 800;
+    }
+
+    .info-block p {
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    .hours-table td {
+      padding: 8px 0;
+      color: var(--text-muted);
+      font-size: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      color: #FFF;
+      font-weight: 700;
+    }
+
+    @media (max-width: 992px) {
+      .location-split {
+        grid-template-columns: 1fr;
+      }
+
+      .map-container {
+        height: 320px;
+      }
+    }
+
+    /* ==========================================================================
+       SECTION 11 — FAQ
+       ========================================================================== */
+    .faq-container {
+      max-width: 840px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      margin-bottom: 18px;
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .faq-question {
+      padding: 26px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 18px;
+    }
+
+    .faq-toggle {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary-volt);
+      font-size: 18px;
+      transition: var(--transition);
+      flex-shrink: 0;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0, 1, 0, 1);
+      padding: 0 30px;
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .faq-item.active {
+      border-color: var(--border-highlight);
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 300px;
+      padding-bottom: 26px;
+    }
+
+    .faq-item.active .faq-toggle {
+      transform: rotate(45deg);
+      background: var(--primary-volt);
+      color: #07080A;
+    }
+
+    /* ==========================================================================
+       SECTION 12 — FINAL CTA
+       ========================================================================== */
+    .final-cta {
+      position: relative;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      padding: 90px 48px;
+      text-align: center;
+      background: linear-gradient(180deg, rgba(7, 8, 10, 0.75) 0%, rgba(7, 8, 10, 0.95) 100%),
+        url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1600&q=80') center/cover;
+      border: 1px solid var(--border-highlight);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8), var(--border-glow);
+    }
+
+    .final-cta h2 {
+      font-family: var(--font-display);
+      font-size: clamp(44px, 7vw, 76px);
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+
+    .final-cta p {
+      font-size: 19px;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+    }
+
+    .final-cta-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    /* ==========================================================================
+       FOOTER
+       ========================================================================== */
+    .footer {
+      background: #030406;
+      border-top: 1px solid var(--border-subtle);
+      padding: 85px 0 35px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.5fr;
+      gap: 48px;
+      margin-bottom: 64px;
+    }
+
+    .footer-brand p {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-top: 18px;
+      max-width: 320px;
+      line-height: 1.65;
+    }
+
+    .footer-col h4 {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 22px;
+      color: #FFF;
+      letter-spacing: 0.5px;
+    }
+
+    .footer-links li {
+      margin-bottom: 14px;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+      font-size: 14px;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--primary-volt);
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .footer-socials a {
+      width: 42px;
+      height: 42px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFF;
+      font-size: 14px;
+      font-weight: 800;
+      transition: var(--transition);
+    }
+
+    .footer-socials a:hover {
+      background: var(--primary-volt);
+      color: #07080A;
+      transform: translateY(-3px);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 35px;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--text-dim);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    @media (max-width: 992px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Floating WhatsApp & Call Widget */
+    .floating-whatsapp {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #25D366;
+      color: #FFF;
+      padding: 12px 20px;
+      border-radius: 100px;
+      font-weight: 800;
+      font-size: 14px;
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+      transition: var(--transition);
+    }
+
+    .floating-whatsapp:hover {
+      transform: scale(1.05);
+      box-shadow: 0 15px 35px rgba(37, 211, 102, 0.6);
+    }
+
+    /* Modal Styling */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(7, 8, 10, 0.88);
+      backdrop-filter: blur(16px);
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .modal.active {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-highlight);
+      border-radius: var(--radius-xl);
+      padding: 44px;
+      max-width: 500px;
+      width: 100%;
+      position: relative;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.9), var(--border-glow);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 22px;
+      right: 22px;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 24px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .modal-close:hover {
+      color: var(--primary-volt);
+    }
+
+    .form-group {
+      margin-bottom: 22px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 15px 18px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      color: #FFF;
+      font-family: inherit;
+      font-size: 15px;
+      transition: var(--transition);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary-volt);
+      background: rgba(204, 255, 0, 0.03);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Ambient Grid Background -->
+  <div class="grid-overlay"></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">⚡</div>
+        <div class="logo-text">POWER<span>SURGE</span></div>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#membership" class="nav-link">Membership</a></li>
+          <li><a href="#goals" class="nav-link">Services</a></li>
+          <li><a href="#trainers" class="nav-link">Trainers</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Live Open Status Clock Indicator -->
+        <div class="status-pill" id="live-status-pill">
+          <div class="status-dot"></div>
+          <span id="live-status-text">Open Today • 7AM-11PM</span>
+        </div>
+        <a href="tel:+8801904485009" class="btn btn-outline btn-sm btn-call">Call Now</a>
+        <button onclick="openModal('Join Today')" class="btn btn-volt btn-sm">Join Today</button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 1 — HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=80"
+        alt="PowerSurge Gym Atmosphere" />
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="location-badge">
+          <span>📍</span> House-377/3, Barek Mollah Mor, 60 Feet Road, Mirpur-2
+        </div>
+
+        <h1 class="hero-title">
+          POWER YOUR BODY.<br />
+          <span class="text-gradient">STRENGTHEN YOUR LIFE.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Affordable fitness training with modern equipment, experienced trainers and flexible memberships in Mirpur-2.
+        </p>
+
+        <div class="hero-buttons">
+          <button onclick="openModal('Hero Join')" class="btn btn-volt">Join Now</button>
+          <a href="#membership" class="btn btn-outline">View Membership</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>500+</h3>
+            <p>Active Members</p>
+          </div>
+          <div class="stat-item">
+            <h3>20+</h3>
+            <p>Modern Equipment</p>
+          </div>
+          <div class="stat-item">
+            <h3>7AM–11PM</h3>
+            <p>Flexible Hours</p>
+          </div>
+          <div class="stat-item">
+            <h3>৳1,000</h3>
+            <p>Starting Plan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      ↓
+    </div>
+  </section>
+
+  <!-- SECTION 2 — WHY POWERSURGE? -->
+  <section class="section-padding" id="why">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag">Why PowerSurge</div>
+        <h2 class="section-title">Why Choose PowerSurge Gym?</h2>
+        <p class="section-subtitle">We provide everything you need to reach your peak performance in a welcoming and
+          supportive community.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">🏋</div>
+          <h3>Modern Equipment</h3>
+          <p>State-of-the-art strength and cardio machinery maintained for optimal workout safety and targeted
+            performance.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">💪</div>
+          <h3>Experienced Trainers</h3>
+          <p>Certified, friendly fitness coaches providing personalized workout advice and form guidance for every
+            level.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">💰</div>
+          <h3>Budget Friendly</h3>
+          <p>The most affordable membership packages in Mirpur-2 with zero compromise on gym quality or hygiene.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">🕒</div>
+          <h3>Long Opening Hours</h3>
+          <p>Open daily from 7:00 AM to 11:00 PM (Fridays 5 PM - 10 PM) so you can train around your busy schedule.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">📍</div>
+          <h3>Convenient Mirpur Location</h3>
+          <p>Prime 60 Feet Road location right at Barek Mollah Mor, making your daily workout routine easily accessible.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">🤝</div>
+          <h3>Friendly Community</h3>
+          <p>A non-intimidating, clean, and motivating space designed for beginners, regulars, men and women alike.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3 — FITNESS GOALS -->
+  <section class="section-padding" id="goals">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag">Tailored Programs</div>
+        <h2 class="section-title">What Are Your Goals?</h2>
+        <p class="section-subtitle">Select your fitness objective and let our trainers customize the perfect workout
+          plan for you.</p>
+      </div>
+
+      <!-- Interactive Goal Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="filter-btn active" onclick="filterGoals('all', this)">All Programs</button>
+        <button class="filter-btn" onclick="filterGoals('strength', this)">Strength & Muscle</button>
+        <button class="filter-btn" onclick="filterGoals('fatloss', this)">Weight & Fat Loss</button>
+        <button class="filter-btn" onclick="filterGoals('beginner', this)">Beginners</button>
+      </div>
+
+      <div class="goals-grid" id="goals-grid-container">
+        <div class="goal-card" data-category="strength">
+          <span class="goal-tag">Hypertrophy</span>
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=800&q=80"
+            alt="Muscle Building" />
+          <div class="goal-card-overlay">
+            <h3>Muscle Building</h3>
+            <p>Hypertrophy-focused training using heavy free weights & precision machines.</p>
+            <div class="goal-arrow">Start Building →</div>
+          </div>
+        </div>
+
+        <div class="goal-card" data-category="fatloss">
+          <span class="goal-tag">Calorie Burn</span>
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80"
+            alt="Weight Loss" />
+          <div class="goal-card-overlay">
+            <h3>Weight Loss</h3>
+            <p>High-calorie burn cardio and circuit workouts designed for fat loss.</p>
+            <div class="goal-arrow">Burn Calories →</div>
+          </div>
+        </div>
+
+        <div class="goal-card" data-category="fatloss">
+          <span class="goal-tag">Sculpt</span>
+          <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=800&q=80"
+            alt="Body Toning" />
+          <div class="goal-card-overlay">
+            <h3>Body Toning</h3>
+            <p>Sculpt and define lean muscle tissue with resistance and core exercises.</p>
+            <div class="goal-arrow">Get Toned →</div>
+          </div>
+        </div>
+
+        <div class="goal-card" data-category="strength">
+          <span class="goal-tag">Powerlifting</span>
+          <img src="https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?auto=format&fit=crop&w=800&q=80"
+            alt="Strength Training" />
+          <div class="goal-card-overlay">
+            <h3>Strength Training</h3>
+            <p>Powerlifting movements to maximize raw power, joint mobility, and stamina.</p>
+            <div class="goal-arrow">Increase Power →</div>
+          </div>
+        </div>
+
+        <div class="goal-card" data-category="beginner">
+          <span class="goal-tag">Wellness</span>
+          <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80"
+            alt="General Fitness" />
+          <div class="goal-card-overlay">
+            <h3>General Fitness</h3>
+            <p>Balanced functional exercise for overall health, longevity, and high energy.</p>
+            <div class="goal-arrow">Stay Active →</div>
+          </div>
+        </div>
+
+        <div class="goal-card" data-category="beginner">
+          <span class="goal-tag">Foundation</span>
+          <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=800&q=80"
+            alt="Beginner Transformation" />
+          <div class="goal-card-overlay">
+            <h3>Beginner Transformation</h3>
+            <p>Step-by-step foundational training with full trainer oversight.</p>
+            <div class="goal-arrow">Start Journey →</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 — ABOUT US -->
+  <section class="section-padding" id="about">
+    <div class="container">
+      <div class="about-split">
+        <div class="about-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1000&q=80"
+            alt="Inside PowerSurge Gym" />
+          <div class="about-badge">
+            <h4>MIRPUR-2</h4>
+            <p>Fitness Hub</p>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-tag">About Us</div>
+          <h2 class="section-title">About PowerSurge</h2>
+          <p class="about-story">
+            PowerSurge Gym & Health Club provides a welcoming environment where anyone—from complete beginners to
+            experienced athletes—can train confidently with modern equipment and professional guidance.
+          </p>
+
+          <div class="achievements-grid">
+            <div class="achievement-item">
+              <span>✓</span> Affordable Membership
+            </div>
+            <div class="achievement-item">
+              <span>✓</span> Spacious Gym Area
+            </div>
+            <div class="achievement-item">
+              <span>✓</span> Clean & Hygienic
+            </div>
+            <div class="achievement-item">
+              <span>✓</span> Professional Support
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-volt">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5 — MEMBERSHIP PLANS -->
+  <section class="section-padding" id="membership">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag">Unbeatable Pricing</div>
+        <h2 class="section-title">Choose Your Membership</h2>
+        <p class="section-subtitle">No hidden fees, no complicated contracts. Straightforward pricing designed for
+          Mirpur residents.</p>
+      </div>
+
+      <div class="plans-grid">
+        <!-- 2 Months -->
+        <div class="plan-card">
+          <div class="plan-duration">2 Months Plan</div>
+          <div class="plan-price">
+            <span class="currency">৳</span>
+            <span class="amount">1,000</span>
+            <span class="per-month">৳500 / mo</span>
+          </div>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path
+                  d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L2.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z" />
+              </svg> Full Strength & Cardio Access</li>
+            <li><svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path
+                  d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L2.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z" />
+              </svg> Locker & Shower Facilities</li>
+            <li><svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path
+                  d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L2.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z" />
+              </svg> General Trainer Assistance</li>
+          </ul>
+          <button onclick="openModal('2 Months Plan')" class="btn btn-outline" style="width:100%">Join Now</button>
+          <div class="plan-no-hidden">No Hidden Charges</div>
+        </div>
+
+        <!-- 4 Months (POPULAR) -->
+        <div class="plan-card popular">
+          <div class="plan-badge">Popular Choice</div>
+          <div class="plan-duration">4 Months Plan</div>
+          <div class="plan-price">
+            <span class="currency">৳</span>
+            <span class="amount">1,500</span>
+            <span class="per-month">৳375 / mo</span>
+          </div>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path
+                  d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L2.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z" />
+              </svg> All 2-Month Features</li>
+            <li><svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path
+                  d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L2.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z" />
+              </svg> Free Workout Orientation</li>
+            <li><svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path
+                  d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L2.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z" />
+              </svg> Progress Tracking Support</li>
+          </ul>
+          <button onclick="openModal('4 Months Plan')" class="btn btn-volt" style="width:100%">Join Now</button>
+          <div class="plan-no-hidden">No Hidden Charges</div>
+        </div>
+
+        <!-- 12 Months (BEST VALUE) -->
+        <div class="plan-card">
+          <div class="plan-badge" style="background:#FFF; color:#07080A;">Best Value</div>
+          <div class="plan-duration">12 Months Plan</div>
+          <div class="plan-price">
+            <span class="currency">৳</span>
+            <span class="amount">2,500</span>
+            <span class="per-month">৳208 / mo</span>
+          </div>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path
+                  d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L2.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z" />
+              </svg> Save ~৳3,500 Yearly!</li>
+            <li><svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path
+                  d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L2.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z" />
+              </svg> Full Year VIP Access</li>
+            <li><svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path
+                  d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L2.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z" />
+              </svg> Priority Trainer Guidance</li>
+          </ul>
+          <button onclick="openModal('12 Months Plan')" class="btn btn-outline" style="width:100%">Join Now</button>
+          <div class="plan-no-hidden">No Hidden Charges</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6 — GYM GALLERY -->
+  <section class="section-padding" id="gallery">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag">Take A Tour</div>
+        <h2 class="section-title">Inside PowerSurge</h2>
+        <p class="section-subtitle">Take a look at our clean, spacious workout zones and heavy duty fitness machinery.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=600&q=80"
+            alt="Equipment Zone" />
+          <div class="gallery-item-overlay">
+            <div class="gallery-item-title">Equipment Zone</div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=600&q=80"
+            alt="Workout Area" />
+          <div class="gallery-item-overlay">
+            <div class="gallery-item-title">Workout Area</div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=600&q=80"
+            alt="Members Training" />
+          <div class="gallery-item-overlay">
+            <div class="gallery-item-title">Members Training</div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1576678927484-cc909957088c?auto=format&fit=crop&w=600&q=80"
+            alt="Cardio Zone" />
+          <div class="gallery-item-overlay">
+            <div class="gallery-item-title">Cardio Zone</div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?auto=format&fit=crop&w=600&q=80"
+            alt="Strength Zone" />
+          <div class="gallery-item-overlay">
+            <div class="gallery-item-title">Strength Zone</div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&w=600&q=80"
+            alt="Reception" />
+          <div class="gallery-item-overlay">
+            <div class="gallery-item-title">Reception & Support</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <button onclick="openModal('View Gallery')" class="btn btn-outline">View Full Gallery</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7 — TRAINERS -->
+  <section class="section-padding" id="trainers">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag">Expert Coaches</div>
+        <h2 class="section-title">Meet Our Trainers</h2>
+        <p class="section-subtitle">Dedicated fitness professionals passionate about helping you achieve your personal
+          best safely.</p>
+      </div>
+
+      <div class="trainers-grid">
+        <div class="trainer-card">
+          <div class="trainer-photo">
+            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=600&q=80"
+              alt="Coach Tanvir" />
+          </div>
+          <div class="trainer-info">
+            <h3 class="trainer-name">Tanvir Ahmed</h3>
+            <div class="trainer-specialty">Bodybuilding & Strength</div>
+            <div class="trainer-exp">6+ Years Experience</div>
+            <div class="trainer-socials">
+              <a href="https://facebook.com" target="_blank" aria-label="Facebook">FB</a>
+              <a href="https://instagram.com" target="_blank" aria-label="Instagram">IG</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-card">
+          <div class="trainer-photo">
+            <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=600&q=80"
+              alt="Coach Nusrat" />
+          </div>
+          <div class="trainer-info">
+            <h3 class="trainer-name">Nusrat Jahan</h3>
+            <div class="trainer-specialty">Weight Loss & Toning</div>
+            <div class="trainer-exp">4+ Years Experience</div>
+            <div class="trainer-socials">
+              <a href="https://facebook.com" target="_blank" aria-label="Facebook">FB</a>
+              <a href="https://instagram.com" target="_blank" aria-label="Instagram">IG</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-card">
+          <div class="trainer-photo">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80"
+              alt="Coach Rahat" />
+          </div>
+          <div class="trainer-info">
+            <h3 class="trainer-name">Rahat Chowdhury</h3>
+            <div class="trainer-specialty">Functional & Cardio</div>
+            <div class="trainer-exp">5+ Years Experience</div>
+            <div class="trainer-socials">
+              <a href="https://facebook.com" target="_blank" aria-label="Facebook">FB</a>
+              <a href="https://instagram.com" target="_blank" aria-label="Instagram">IG</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8 — HOW IT WORKS -->
+  <section class="section-padding" id="how-it-works">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag">Simple Process</div>
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-subtitle">Get started on your fitness transformation in 3 easy steps.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Choose Membership</h3>
+          <p>Pick the 2-month, 4-month, or 12-month package that aligns with your goals and budget.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Visit the Gym</h3>
+          <p>Come to our Mirpur-2 location at Barek Mollah Mor for your orientation & setup.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Start Your Fitness Journey</h3>
+          <p>Train with top-tier equipment and coach support to build the body you desire.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9 — TESTIMONIALS -->
+  <section class="section-padding" id="testimonials">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag">Real Results</div>
+        <h2 class="section-title">What Members Say</h2>
+        <p class="section-subtitle">Hear directly from Mirpur residents training daily at PowerSurge.</p>
+      </div>
+
+      <div class="testimonials-wrapper">
+        <div class="testimonial-slide active">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            "PowerSurge is hands down the best gym in Mirpur-2 for budget-friendly workouts. Clean environment, friendly
+            trainers who always fix your form, and the 12-month package is insane value!"
+          </p>
+          <div class="member-info">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+              alt="Member" class="member-photo" />
+            <div class="member-details">
+              <h4>Shafiqul Islam</h4>
+              <p>Lost 10 kg in 4 Months</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-slide">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            "As a beginner, I was worried about gym anxiety. The atmosphere at PowerSurge is super welcoming and
+            supportive. Trainers are always there to guide you."
+          </p>
+          <div class="member-info">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80"
+              alt="Member" class="member-photo" />
+            <div class="member-details">
+              <h4>Nusrat Yeasmin</h4>
+              <p>Active Gym Member</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-controls">
+          <button class="carousel-btn" onclick="prevSlide()">←</button>
+          <button class="carousel-btn" onclick="nextSlide()">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 10 — LOCATION -->
+  <section class="section-padding" id="contact">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag">Find Us</div>
+        <h2 class="section-title">Gym Location & Hours</h2>
+        <p class="section-subtitle">Conveniently located on 60 Feet Road in Mirpur-2, Dhaka.</p>
+      </div>
+
+      <div class="location-split">
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.5976527581177!2d90.36421!3d23.79731!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c0c666666667%3A0x6666666666666666!2s60%20Feet%20Rd%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1600000000000!5m2!1sen!2sbd"
+            allowfullscreen="" loading="lazy"></iframe>
+        </div>
+
+        <div class="location-details">
+          <div class="info-block">
+            <h4>Address</h4>
+            <p>House-377/3, Barek Mollah Mor, Kamal Soroni, 60 Feet Road, Mirpur-2, Dhaka-1216, Bangladesh</p>
+          </div>
+
+          <div class="info-block">
+            <h4>Phone & Contact</h4>
+            <p><strong>Phone:</strong> +880 1904-485009</p>
+            <p><strong>Facebook:</strong> PowerSurge Gym</p>
+            <p><strong>Instagram:</strong> @powersurge_gym_01</p>
+          </div>
+
+          <div class="info-block">
+            <h4>Operating Hours</h4>
+            <table class="hours-table">
+              <tr>
+                <td>Saturday – Thursday</td>
+                <td>7:00 AM – 11:00 PM</td>
+              </tr>
+              <tr>
+                <td>Friday</td>
+                <td>5:00 PM – 10:00 PM</td>
+              </tr>
+            </table>
+          </div>
+
+          <a href="https://maps.google.com" target="_blank" class="btn btn-volt" style="margin-top:16px;">Get Directions
+            →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 11 — FAQ -->
+  <section class="section-padding" id="faq">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag">Got Questions?</div>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Everything you need to know before joining PowerSurge Gym.</p>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Do beginners join PowerSurge Gym?</span>
+            <div class="faq-toggle">+</div>
+          </div>
+          <div class="faq-answer">
+            Yes! A large portion of our members are beginners. Our trainers provide complete initial guidance to ensure
+            you feel confident using the equipment safely.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Are fitness trainers available on the floor?</span>
+            <div class="faq-toggle">+</div>
+          </div>
+          <div class="faq-answer">
+            Yes, experienced general trainers are present during operational hours to assist with form, exercise
+            selection, and machine setup.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Is there parking available near the gym?</span>
+            <div class="faq-toggle">+</div>
+          </div>
+          <div class="faq-answer">
+            Yes, convenient bike and car parking is available along 60 Feet Road right outside our facility.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Can women join PowerSurge Gym?</span>
+            <div class="faq-toggle">+</div>
+          </div>
+          <div class="faq-answer">
+            Absolutely! PowerSurge offers a clean, respectful, and safe workout environment suitable for both men and
+            women.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>What should I bring on my first day?</span>
+            <div class="faq-toggle">+</div>
+          </div>
+          <div class="faq-answer">
+            Bring comfortable workout attire, clean gym shoes, a small towel, and your personal water bottle.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 12 — FINAL CTA -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="final-cta">
+        <h2>READY TO BECOME STRONGER?</h2>
+        <p>Join PowerSurge Gym today and start your journey towards a healthier life.</p>
+
+        <div class="final-cta-buttons">
+          <button onclick="openModal('Final CTA')" class="btn btn-volt">Join Now</button>
+          <a href="tel:+8801904485009" class="btn btn-outline">Call Us (+880 1904-485009)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-icon">⚡</div>
+            <div class="logo-text">POWER<span>SURGE</span></div>
+          </a>
+          <p>Modern, affordable fitness center in Mirpur-2, Dhaka dedicated to helping everyone build strength and
+            consistency.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#membership">Membership</a></li>
+            <li><a href="#goals">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Operating Hours</h4>
+          <ul class="footer-links">
+            <li>Sat – Thu: 7 AM – 11 PM</li>
+            <li>Friday: 5 PM – 10 PM</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact & Social</h4>
+          <p style="color:var(--text-muted); font-size:14px; margin-bottom:8px;">House-377/3, Barek Mollah Mor, 60 Feet
+            Road, Mirpur-2, Dhaka</p>
+          <p style="color:var(--primary-volt); font-size:14px; font-weight:700;">+880 1904-485009</p>
+
+          <div class="footer-socials">
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook">FB</a>
+            <a href="https://instagram.com/powersurge_gym_01" target="_blank" aria-label="Instagram">IG</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 PowerSurge Gym & Health Club. All Rights Reserved. Powered by PowerSurge Gym.
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING QUICK CALL / WHATSAPP ACTION BUTTON -->
+  <a href="https://wa.me/8801904485009" target="_blank" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+    💬 Direct Contact
+  </a>
+
+  <!-- JOIN MODAL -->
+  <div class="modal" id="join-modal">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <h3 style="font-family:var(--font-display); font-size:34px; margin-bottom:8px;">Join PowerSurge Gym</h3>
+      <p style="color:var(--text-muted); font-size:14px; margin-bottom:26px;">Fill out your details to reserve your
+        membership or book a free gym visit.</p>
+
+      <form onsubmit="handleFormSubmit(event)">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" class="form-control" placeholder="e.g. Tanvir Hossain" required />
+        </div>
+
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" class="form-control" placeholder="01900000000" required />
+        </div>
+
+        <div class="form-group">
+          <label>Preferred Plan</label>
+          <select class="form-control" id="modal-plan-select">
+            <option>2 Months (৳1,000)</option>
+            <option selected>4 Months (৳1,500 - Popular)</option>
+            <option>12 Months (৳2,500 - Best Value)</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-volt" style="width:100%">Confirm Registration</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE JAVASCRIPT -->
+  <script>
+    // Header Scroll Effect & Active Nav Highlight
+    const header = document.getElementById('header');
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // Mobile Navigation Toggle
+    const mobileToggle = document.getElementById('mobile-toggle');
+    const navMenu = document.getElementById('nav-menu');
+    mobileToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('open');
+    });
+
+    // Goals Filter Functionality
+    function filterGoals(category, btnElement) {
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      filterBtns.forEach(btn => btn.classList.remove('active'));
+      btnElement.classList.add('active');
+
+      const cards = document.querySelectorAll('#goals-grid-container .goal-card');
+      cards.forEach(card => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // FAQ Accordion Toggle
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => {
+      const question = item.querySelector('.faq-question');
+      question.addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
+        faqItems.forEach(i => i.classList.remove('active'));
+        if (!isActive) {
+          item.classList.add('active');
+        }
+      });
+    });
+
+    // Testimonials Carousel Logic
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.testimonial-slide');
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.toggle('active', i === index);
+      });
+    }
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    // Modal Logic
+    const modal = document.getElementById('join-modal');
+    function openModal(planName = '') {
+      modal.classList.add('active');
+      if (planName) {
+        const select = document.getElementById('modal-plan-select');
+        for (let i = 0; i < select.options.length; i++) {
+          if (select.options[i].text.includes(planName)) {
+            select.selectedIndex = i;
+            break;
+          }
+        }
+      }
+    }
+    function closeModal() {
+      modal.classList.remove('active');
+    }
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      alert('Thank you! Your registration request has been submitted. Our team will contact you shortly.');
+      closeModal();
+    }
+  </script>
+</body>
+
+</html>
