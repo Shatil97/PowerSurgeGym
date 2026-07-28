@@ -8,7 +8,7 @@ export default function Steps() {
     {
       num: "02",
       title: "Visit Gym",
-      description: "Come to Mirpur-2 for your activation.",
+      description: "Visit our location for your activation.",
     },
     {
       num: "03",

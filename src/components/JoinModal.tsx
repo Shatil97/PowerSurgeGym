@@ -41,7 +41,7 @@ export default function JoinModal({ isOpen, onClose, selectedPlan }: JoinModalPr
               Registration Received!
             </h3>
             <p className="font-body text-on-surface-variant text-sm mb-6">
-              Thank you, {formData.name}! Our team in Mirpur-2 will contact you shortly on {formData.phone} to confirm your high-performance activation.
+              Thank you, {formData.name}! Our team will contact you shortly on {formData.phone} to confirm your high-performance activation.
             </p>
             <button
               onClick={() => {
@@ -59,7 +59,7 @@ export default function JoinModal({ isOpen, onClose, selectedPlan }: JoinModalPr
               Join BestGym
             </h3>
             <p className="font-body text-on-surface-variant text-xs mb-6">
-              Enter your details below to activate your membership in Mirpur-2.
+              Enter your details below to activate your membership.
             </p>
 
             <form onSubmit={handleSubmit} className="space-y-4 font-body">

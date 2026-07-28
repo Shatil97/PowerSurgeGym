@@ -15,14 +15,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "BestGym | Mirpur-2 High Performance Fitness",
+  title: "BestGym | High Performance Fitness",
   description:
-    "BestGym in Mirpur-2, Dhaka. High performance fitness center with modern strength equipment, certified coaches, and affordable memberships starting from ৳1,000.",
+    "BestGym is a high performance fitness center with modern strength equipment, certified coaches, and affordable memberships starting from $10/month.",
   keywords: [
-    "Gym Mirpur 2",
-    "Fitness Club Dhaka",
+    "Gym",
+    "Fitness Club",
     "BestGym",
-    "Bodybuilding Bangladesh",
+    "Bodybuilding",
     "High Performance Fitness",
   ],
 };

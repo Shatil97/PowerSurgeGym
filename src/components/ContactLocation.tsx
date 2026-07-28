@@ -17,7 +17,7 @@ export default function ContactLocation() {
           </div>
           <div className="absolute bottom-6 left-6 p-4 bg-black/80 backdrop-blur-md border border-primary/50 rounded-lg">
             <p className="font-headline font-bold text-primary text-sm uppercase">BestGym HQ</p>
-            <p className="font-body text-xs text-on-surface-variant">Mirpur-2, Dhaka, Bangladesh</p>
+            <p className="font-body text-xs text-on-surface-variant">Fitness City, CA</p>
           </div>
         </div>
 
@@ -35,7 +35,7 @@ export default function ContactLocation() {
                   Address
                 </p>
                 <p className="font-body text-base text-on-surface">
-                  Road 4, Block C, Mirpur-2 (Near Stadium), Dhaka
+                  123 Fitness Way, Muscle City, CA 90210
                 </p>
               </div>
             </div>
@@ -59,7 +59,7 @@ export default function ContactLocation() {
                   Phone
                 </p>
                 <p className="font-body text-base text-on-surface">
-                  +880 1234-567890
+                  +1 (555) 123-4567
                 </p>
               </div>
             </div>

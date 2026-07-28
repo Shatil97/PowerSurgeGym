@@ -19,18 +19,18 @@ export default function FinalCTA({ onOpenModal }: FinalCTAProps) {
           Ready To Become Stronger?
         </h2>
         <p className="font-body text-base sm:text-lg text-on-surface-variant max-w-lg mx-auto">
-          Join BestGym Today and start your high-performance evolution in Mirpur-2.
+          Join BestGym Today and start your high-performance evolution.
         </p>
 
         <div className="flex flex-wrap justify-center gap-4 pt-4">
           <button
-            onClick={() => onOpenModal("Final CTA Join")}
+            onClick={(e) => e.preventDefault()}
             className="px-10 py-4 bg-primary-container text-white font-body text-sm font-bold uppercase tracking-wider rounded-xl red-glow-hover transition-all active:scale-95 shadow-lg"
           >
             Join Now
           </button>
           <a
-            href="tel:+8801234567890"
+            href="tel:+15551234567"
             className="px-10 py-4 border border-white text-white font-body text-sm font-bold uppercase tracking-wider rounded-xl hover:bg-white hover:text-black transition-all active:scale-95"
           >
             Call Us

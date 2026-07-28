@@ -62,13 +62,13 @@ export default function Home() {
 
           <div className="flex gap-4 items-center">
             <a
-              href="tel:+8801234567890"
+              href="tel:+15551234567"
               className="hidden lg:block px-6 py-2 border border-on-surface text-on-surface font-label-sm uppercase rounded-xl hover:border-primary hover:text-primary transition-all active:scale-95 text-center"
             >
               Call Now
             </a>
             <button
-              onClick={() => handleOpenModal("General Activation")}
+              onClick={(e) => e.preventDefault()}
               className="px-6 py-2 bg-primary-container text-white font-label-sm uppercase rounded-xl red-glow-hover active:scale-95 transition-all"
             >
               Join Today
@@ -93,7 +93,7 @@ export default function Home() {
             <a onClick={() => setMobileMenuOpen(false)} className="font-body-md text-on-surface hover:text-primary" href="#trainers">Trainers</a>
             <a onClick={() => setMobileMenuOpen(false)} className="font-body-md text-on-surface hover:text-primary" href="#testimonials">Reviews</a>
             <a onClick={() => setMobileMenuOpen(false)} className="font-body-md text-on-surface hover:text-primary" href="#contact">Contact</a>
-            <a href="tel:+8801234567890" className="w-full text-center px-6 py-3 border border-on-surface text-on-surface uppercase font-label-sm rounded-xl">Call Now</a>
+            <a href="tel:+15551234567" className="w-full text-center px-6 py-3 border border-on-surface text-on-surface uppercase font-label-sm rounded-xl">Call Now</a>
           </nav>
         )}
       </header>
@@ -105,7 +105,7 @@ export default function Home() {
             <div className="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent z-10" />
             <img
               className="w-full h-full object-cover"
-              data-alt="A high-energy, cinematic shot of a modern industrial gym interior in Mirpur-2, featuring high-end chrome weight machines and red LED accent lighting."
+              data-alt="A high-energy, cinematic shot of a modern industrial gym interior, featuring high-end chrome weight machines and red LED accent lighting."
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1-esCE8xtoRQibrKexPutFWDP6iPbHsgkyMOBOTuwLuSXhLtZx3gkmBRpQtG0xCafUbVnrqZYbSZjjIvYgPyLpfwDqgz8LVHehWvppQRKeMu3uU-QSB22s3R_lTWHCYHgv1llUnpKFc0M3LDhvzGDFgvQMQonG6k4XAmsy9u9fhGlmCICdPjyclJ7vQBTzS5luk8XN1UVqQtjWzHv1CHX1G70onPJw6UTlCjpXs857blPASZ82aiCprOnZZBaSv4l9wAZnvT0gZGj"
               alt="BestGym Atmosphere"
             />
@@ -119,12 +119,12 @@ export default function Home() {
               </h1>
 
               <p className="font-body-md text-body-md text-on-surface-variant max-w-lg">
-                Affordable fitness training with modern equipment, experienced trainers and flexible memberships in Mirpur-2.
+                Affordable fitness training with modern equipment, experienced trainers and flexible memberships at our fitness center.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-4">
                 <button
-                  onClick={() => handleOpenModal("Hero Join Now")}
+                  onClick={(e) => e.preventDefault()}
                   className="px-8 py-4 bg-primary-container text-white font-label-sm uppercase text-lg rounded-xl red-glow-hover transition-all"
                 >
                   Join Now
@@ -225,7 +225,7 @@ export default function Home() {
                   Convenient Location
                 </h3>
                 <p className="text-on-surface-variant text-sm">
-                  Heart of Mirpur-2, easily accessible from all major residential blocks.
+                  Located in the heart of the city, easily accessible from all major areas.
                 </p>
               </div>
 
@@ -252,7 +252,7 @@ export default function Home() {
               <div className="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-primary" />
               <img
                 className="w-full aspect-square object-cover border border-outline-variant grayscale hover:grayscale-0 transition-all duration-500 rounded-xl"
-                data-alt="A wide-angle, symmetrical shot of the BestGym interior in Mirpur-2."
+                data-alt="A wide-angle, symmetrical shot of the BestGym interior."
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfp0cBtYYajjkhuvTqf3mpq9UXThfllWmJPC_KzDayOS5TfVZ6kzB3nximdZvgNsds1NorClK41uImm6w0IZXu9sJWBi32vVUYPM-t8rYoLNYpXVxTmV5m_xpRzJ3ZE92C9Tmnc6uF1Rfa_5eV1DrRJwn7ndXan_KYTSm07rvzh8FOah76d3EjYblFD_g_2taeY_Ei_l7GQ5AVpYXLrLMattzIKj-PMvlbwiba2Vtciy6pnzYz13SGBtPCbhvxbmmwVWK4F5zxmkIJ"
                 alt="Inside BestGym"
               />
@@ -262,7 +262,7 @@ export default function Home() {
                 About BestGym
               </h2>
               <p className="font-body-md text-on-surface-variant leading-relaxed">
-                Born from the need for a no-nonsense, high-performance training ground in Mirpur-2, BestGym is more than just a fitness center. We are a dedicated ecosystem for physical transformation, blending modern technical expertise with a gritty commitment to results.
+                Born from the need for a no-nonsense, high-performance training ground, BestGym is more than just a fitness center. We are a dedicated ecosystem for physical transformation, blending modern technical expertise with a gritty commitment to results.
               </p>
               <ul className="space-y-4 py-4">
                 <li className="flex items-center gap-3">
@@ -291,7 +291,7 @@ export default function Home() {
                 </li>
               </ul>
               <button
-                onClick={() => handleOpenModal("About Learn More")}
+                onClick={(e) => e.preventDefault()}
                 className="px-8 py-3 bg-surface border border-outline-variant text-on-surface font-label-sm uppercase rounded-xl hover:border-primary transition-all"
               >
                 Learn More
@@ -400,7 +400,7 @@ export default function Home() {
                   <li className="pb-2">Orientation Session</li>
                 </ul>
                 <button
-                  onClick={() => handleOpenModal("2 Months Plan")}
+                  onClick={(e) => e.preventDefault()}
                   className="w-full py-4 border border-on-surface text-on-surface uppercase font-label-sm rounded-xl hover:bg-on-surface hover:text-black transition-all"
                 >
                   Join Now
@@ -425,7 +425,7 @@ export default function Home() {
                   <li className="pb-2">Diet Consultation</li>
                 </ul>
                 <button
-                  onClick={() => handleOpenModal("4 Months Plan")}
+                  onClick={(e) => e.preventDefault()}
                   className="w-full py-4 bg-primary-container text-white uppercase font-label-sm rounded-xl transition-all active:scale-95"
                 >
                   Join Now
@@ -448,7 +448,7 @@ export default function Home() {
                   <li className="pb-2">Advanced Transformation Plan</li>
                 </ul>
                 <button
-                  onClick={() => handleOpenModal("12 Months Plan")}
+                  onClick={(e) => e.preventDefault()}
                   className="w-full py-4 border border-on-surface text-on-surface uppercase font-label-sm rounded-xl hover:bg-on-surface hover:text-black transition-all"
                 >
                   Join Now
@@ -466,7 +466,7 @@ export default function Home() {
                 Inside BestGym
               </h2>
               <button
-                onClick={() => handleOpenModal("Full Gallery View")}
+                onClick={(e) => e.preventDefault()}
                 className="px-8 py-3 border border-outline-variant text-on-surface uppercase font-label-sm rounded-xl hover:border-primary transition-all"
               >
                 View Full Gallery
@@ -638,7 +638,7 @@ export default function Home() {
                 <h3 className="font-headline-lg-mobile text-headline-lg-mobile uppercase mb-2 text-white italic">
                   Visit Gym
                 </h3>
-                <p className="text-on-surface-variant text-sm">Come to Mirpur-2 for your activation.</p>
+                <p className="text-on-surface-variant text-sm">Visit our location for your activation.</p>
               </div>
 
               <div className="relative z-10 bg-surface-container-lowest p-6 text-center rounded-xl border border-outline-variant/30">
@@ -660,7 +660,7 @@ export default function Home() {
             <div className="h-[450px] bg-surface-container border border-outline-variant relative overflow-hidden rounded-xl">
               <div
                 className="w-full h-full bg-cover bg-center"
-                data-location="Mirpur-2, Dhaka"
+                data-location="Fitness City, CA"
                 style={{
                   backgroundImage:
                     "url('https://lh3.googleusercontent.com/aida-public/AB6AXuA_UELBb-xyt3V5sXpWZfhKQytFkj3MmsfvCOubCNUOK4ujRsWEBy2e37ta1nNlE0MrgUqCpdHv-lcklDy2q0KDhyAk5Ki509M2ambqoCKupA65pVwT-aVcDivTsJjjWhT4LUiOF7TyYDgjKJWxg7TL51Y4k-rwBvuzIJJKCSqffPcQfQods_v-LBtwPcRceaTmvDXlBvDYCkRa3ApnB-v_Ao6tLulQnsOXYF8XucBXJ0FmbiGzaqZksxsQpcUW9wPnFD2yVlCTD8iY')",
@@ -670,7 +670,7 @@ export default function Home() {
               </div>
               <div className="absolute bottom-6 left-6 p-4 bg-black/80 backdrop-blur-md border border-primary/50 rounded-lg">
                 <p className="font-bold text-primary">BestGym HQ</p>
-                <p className="text-xs text-on-surface-variant">Mirpur-2, Dhaka, Bangladesh</p>
+                <p className="text-xs text-on-surface-variant">Fitness City, CA</p>
               </div>
             </div>
 
@@ -683,7 +683,7 @@ export default function Home() {
                   <span className="material-symbols-outlined text-primary">location_on</span>
                   <div>
                     <p className="font-bold uppercase text-xs tracking-widest text-on-surface-variant">Address</p>
-                    <p className="font-body-md">Road 4, Block C, Mirpur-2 (Near Stadium), Dhaka</p>
+                    <p className="font-body-md">123 Fitness Way, Muscle City, CA 90210</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -697,7 +697,7 @@ export default function Home() {
                   <span className="material-symbols-outlined text-primary">call</span>
                   <div>
                     <p className="font-bold uppercase text-xs tracking-widest text-on-surface-variant">Phone</p>
-                    <p className="font-body-md">+880 1234-567890</p>
+                    <p className="font-body-md">+1 (555) 123-4567</p>
                   </div>
                 </div>
               </div>
@@ -781,17 +781,17 @@ export default function Home() {
               Ready To Become Stronger?
             </h2>
             <p className="font-body-md text-on-surface-variant">
-              Join BestGym Today and start your high-performance evolution in Mirpur-2.
+              Join BestGym Today and start your high-performance evolution.
             </p>
             <div className="flex flex-wrap justify-center gap-6 pt-8">
               <button
-                onClick={() => handleOpenModal("Final CTA Join")}
+                onClick={(e) => e.preventDefault()}
                 className="px-12 py-5 bg-primary-container text-white font-label-sm uppercase text-xl rounded-xl red-glow-hover transition-all active:scale-95"
               >
                 Join Now
               </button>
               <a
-                href="tel:+8801234567890"
+                href="tel:+15551234567"
                 className="px-12 py-5 border border-white text-white font-label-sm uppercase text-xl rounded-xl hover:bg-white hover:text-black transition-all text-center inline-block"
               >
                 Call Us
@@ -809,7 +809,7 @@ export default function Home() {
               BestGym
             </div>
             <p className="text-on-surface-variant text-sm leading-relaxed">
-              Engineered for Intensity. The premier training destination in Mirpur-2 for those who demand real progress.
+              Engineered for Intensity. The premier training destination for those who demand real progress.
             </p>
             <div className="flex gap-4">
               <a className="w-10 h-10 border border-outline-variant flex items-center justify-center rounded-xl hover:border-primary transition-colors" href="#">
@@ -843,11 +843,11 @@ export default function Home() {
             <ul className="space-y-4 text-sm text-on-surface-variant">
               <li className="flex gap-3">
                 <span className="material-symbols-outlined text-primary text-sm">location_on</span>
-                <span>Road 4, Block C, Mirpur-2, Dhaka</span>
+                <span>123 Fitness Way, Muscle City, CA 90210</span>
               </li>
               <li className="flex gap-3">
                 <span className="material-symbols-outlined text-primary text-sm">call</span>
-                <span>+880 1234-567890</span>
+                <span>+1 (555) 123-4567</span>
               </li>
               <li className="flex gap-3">
                 <span className="material-symbols-outlined text-primary text-sm">mail</span>

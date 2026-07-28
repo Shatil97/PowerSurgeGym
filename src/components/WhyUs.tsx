@@ -25,7 +25,7 @@ export default function WhyUs() {
     {
       icon: <MapPin className="w-8 h-8 text-primary group-hover:scale-110 transition-transform" />,
       title: "Convenient Location",
-      description: "Heart of Mirpur-2, easily accessible from all major residential blocks.",
+      description: "Located in the heart of the city, easily accessible from all major areas.",
     },
     {
       icon: <Users className="w-8 h-8 text-primary group-hover:scale-110 transition-transform" />,

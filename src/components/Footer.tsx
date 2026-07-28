@@ -11,7 +11,7 @@ export default function Footer() {
             BestGym
           </div>
           <p className="font-body text-on-surface-variant text-sm leading-relaxed">
-            Engineered for Intensity. The premier training destination in Mirpur-2 for those who demand real progress.
+            Engineered for Intensity. The premier training destination for those who demand real progress.
           </p>
           <div className="flex gap-4">
             <a
@@ -77,11 +77,11 @@ export default function Footer() {
           <ul className="space-y-4 font-body text-sm text-on-surface-variant">
             <li className="flex gap-3">
               <MapPin className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-              <span>Road 4, Block C, Mirpur-2, Dhaka</span>
+              <span>123 Fitness Way, Muscle City, CA 90210</span>
             </li>
             <li className="flex gap-3">
               <Phone className="w-4 h-4 text-primary shrink-0" />
-              <span>+880 1234-567890</span>
+              <span>+1 (555) 123-4567</span>
             </li>
             <li className="flex gap-3">
               <Mail className="w-4 h-4 text-primary shrink-0" />

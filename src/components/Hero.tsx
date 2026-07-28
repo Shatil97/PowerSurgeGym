@@ -25,12 +25,12 @@ export default function Hero({ onOpenModal }: HeroProps) {
           </h1>
 
           <p className="font-body text-base sm:text-lg text-on-surface-variant max-w-lg leading-relaxed">
-            Affordable fitness training with modern equipment, experienced trainers and flexible memberships in Mirpur-2.
+            Affordable fitness training with modern equipment, experienced trainers and flexible memberships at our fitness center.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-4">
             <button
-              onClick={() => onOpenModal("Hero Join")}
+              onClick={(e) => e.preventDefault()}
               className="px-8 py-4 bg-primary-container text-white font-body text-xs sm:text-sm font-extrabold uppercase tracking-wider rounded-xl red-glow-hover transition-all active:scale-95"
             >
               Join Now

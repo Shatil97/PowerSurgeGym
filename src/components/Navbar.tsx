@@ -68,14 +68,14 @@ export default function Navbar({ onOpenModal }: NavbarProps) {
         {/* Actions */}
         <div className="hidden lg:flex gap-4 items-center">
           <a
-            href="tel:+8801234567890"
+            href="tel:+15551234567"
             className="px-6 py-2 border border-on-surface text-on-surface font-body text-xs uppercase tracking-wider font-semibold rounded-xl hover:border-primary hover:text-primary transition-all active:scale-95 flex items-center gap-2"
           >
             <Phone className="w-3.5 h-3.5" />
             Call Now
           </a>
           <button
-            onClick={() => onOpenModal("General Inquiry")}
+            onClick={(e) => e.preventDefault()}
             className="px-6 py-2 bg-primary-container text-white font-body text-xs uppercase tracking-wider font-bold rounded-xl red-glow-hover active:scale-95 transition-all"
           >
             Join Today
@@ -110,20 +110,20 @@ export default function Navbar({ onOpenModal }: NavbarProps) {
           ))}
           <div className="flex flex-col gap-3 pt-4 border-t border-outline-variant">
             <button
-              onClick={() => {
+              onClick={(e) => {
+                e.preventDefault();
                 setMobileOpen(false);
-                onOpenModal("Mobile Join");
               }}
               className="w-full py-3 bg-primary-container text-white font-body text-xs uppercase font-bold rounded-xl text-center red-glow-hover"
             >
               Join Today
             </button>
             <a
-              href="tel:+8801234567890"
+              href="tel:+15551234567"
               className="w-full py-3 border border-on-surface text-on-surface font-body text-xs uppercase font-semibold rounded-xl text-center flex items-center justify-center gap-2"
             >
               <Phone className="w-4 h-4 text-primary" />
-              +880 1234-567890
+              +1 (555) 123-4567
             </a>
           </div>
         </div>
