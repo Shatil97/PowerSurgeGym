@@ -39,7 +39,7 @@ export default function WhyUs() {
       <div className="max-w-container-max mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
           <h2 className="font-headline text-3xl sm:text-4xl font-bold uppercase italic border-l-4 border-primary pl-4 text-white">
-            Why Choose PowerSurge Gym?
+            Why Choose BestGym?
           </h2>
         </div>
 

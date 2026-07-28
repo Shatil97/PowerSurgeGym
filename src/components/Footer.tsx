@@ -8,7 +8,7 @@ export default function Footer() {
         {/* Col 1 */}
         <div className="space-y-6">
           <div className="font-headline text-2xl font-bold text-primary italic uppercase tracking-tighter">
-            PowerSurge Gym
+            BestGym
           </div>
           <p className="font-body text-on-surface-variant text-sm leading-relaxed">
             Engineered for Intensity. The premier training destination in Mirpur-2 for those who demand real progress.
@@ -85,14 +85,14 @@ export default function Footer() {
             </li>
             <li className="flex gap-3">
               <Mail className="w-4 h-4 text-primary shrink-0" />
-              <span>info@powersurgegym.com</span>
+              <span>info@bestgym.com</span>
             </li>
           </ul>
         </div>
       </div>
 
       <div className="px-4 sm:px-10 py-6 border-t border-outline-variant/30 text-center font-body text-xs text-on-surface-variant uppercase tracking-widest">
-        © {new Date().getFullYear()} PowerSurge Gym. Engineered for Intensity.
+        © {new Date().getFullYear()} BestGym. Engineered for Intensity.
       </div>
     </footer>
   );

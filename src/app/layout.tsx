@@ -15,13 +15,13 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "PowerSurge Gym | Mirpur-2 High Performance Fitness",
+  title: "BestGym | Mirpur-2 High Performance Fitness",
   description:
-    "PowerSurge Gym in Mirpur-2, Dhaka. High performance fitness center with modern strength equipment, certified coaches, and affordable memberships starting from ৳1,000.",
+    "BestGym in Mirpur-2, Dhaka. High performance fitness center with modern strength equipment, certified coaches, and affordable memberships starting from ৳1,000.",
   keywords: [
     "Gym Mirpur 2",
     "Fitness Club Dhaka",
-    "PowerSurge Gym",
+    "BestGym",
     "Bodybuilding Bangladesh",
     "High Performance Fitness",
   ],

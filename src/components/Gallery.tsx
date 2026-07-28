@@ -8,7 +8,7 @@ export default function Gallery({ onOpenModal }: GalleryProps) {
       <div className="max-w-container-max mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-center mb-12 gap-6">
           <h2 className="font-headline text-3xl sm:text-5xl font-bold uppercase italic text-white">
-            Inside PowerSurge
+            Inside BestGym
           </h2>
           <button
             onClick={() => onOpenModal("Full Gallery View")}

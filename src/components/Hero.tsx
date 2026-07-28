@@ -12,7 +12,7 @@ export default function Hero({ onOpenModal }: HeroProps) {
         <div className="absolute inset-0 bg-gradient-to-r from-background via-background/70 to-transparent z-10" />
         <img
           className="w-full h-full object-cover filter brightness-[0.4] contrast-125"
-          alt="PowerSurge Gym Interior"
+          alt="BestGym Interior"
           src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1-esCE8xtoRQibrKexPutFWDP6iPbHsgkyMOBOTuwLuSXhLtZx3gkmBRpQtG0xCafUbVnrqZYbSZjjIvYgPyLpfwDqgz8LVHehWvppQRKeMu3uU-QSB22s3R_lTWHCYHgv1llUnpKFc0M3LDhvzGDFgvQMQonG6k4XAmsy9u9fhGlmCICdPjyclJ7vQBTzS5luk8XN1UVqQtjWzHv1CHX1G70onPJw6UTlCjpXs857blPASZ82aiCprOnZZBaSv4l9wAZnvT0gZGj"
         />
       </div>

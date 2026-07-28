@@ -40,7 +40,7 @@ export default function Navbar({ onOpenModal }: NavbarProps) {
       <div className="flex justify-between items-center px-4 sm:px-10 max-w-container-max mx-auto w-full">
         {/* Brand Logo */}
         <Link href="#" className="font-headline text-2xl sm:text-3xl font-bold text-primary uppercase italic tracking-tighter">
-          PowerSurge Gym
+          BestGym
         </Link>
 
         {/* Desktop Nav */}

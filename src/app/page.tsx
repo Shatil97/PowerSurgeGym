@@ -33,7 +33,7 @@ export default function Home() {
       >
         <div className="flex justify-between items-center px-4 sm:px-margin-desktop py-stack-md w-full max-w-container-max mx-auto">
           <a href="#" className="font-headline-lg text-2xl sm:text-headline-lg font-bold text-primary uppercase italic tracking-tighter">
-            PowerSurge Gym
+            BestGym
           </a>
 
           <nav className="hidden md:flex gap-8 items-center">
@@ -107,7 +107,7 @@ export default function Home() {
               className="w-full h-full object-cover"
               data-alt="A high-energy, cinematic shot of a modern industrial gym interior in Mirpur-2, featuring high-end chrome weight machines and red LED accent lighting."
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1-esCE8xtoRQibrKexPutFWDP6iPbHsgkyMOBOTuwLuSXhLtZx3gkmBRpQtG0xCafUbVnrqZYbSZjjIvYgPyLpfwDqgz8LVHehWvppQRKeMu3uU-QSB22s3R_lTWHCYHgv1llUnpKFc0M3LDhvzGDFgvQMQonG6k4XAmsy9u9fhGlmCICdPjyclJ7vQBTzS5luk8XN1UVqQtjWzHv1CHX1G70onPJw6UTlCjpXs857blPASZ82aiCprOnZZBaSv4l9wAZnvT0gZGj"
-              alt="PowerSurge Gym Atmosphere"
+              alt="BestGym Atmosphere"
             />
           </div>
 
@@ -159,12 +159,12 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 3. WHY POWERSURGE */}
+        {/* 3. WHY BESTGYM */}
         <section className="py-stack-lg bg-surface-container-lowest px-4 sm:px-margin-desktop" id="services">
           <div className="max-w-container-max mx-auto">
             <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
               <h2 className="font-headline-lg text-2xl sm:text-headline-lg uppercase italic border-l-4 border-primary pl-4 text-white">
-                Why Choose PowerSurge Gym?
+                Why Choose BestGym?
               </h2>
             </div>
 
@@ -252,17 +252,17 @@ export default function Home() {
               <div className="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-primary" />
               <img
                 className="w-full aspect-square object-cover border border-outline-variant grayscale hover:grayscale-0 transition-all duration-500 rounded-xl"
-                data-alt="A wide-angle, symmetrical shot of the PowerSurge Gym interior in Mirpur-2."
+                data-alt="A wide-angle, symmetrical shot of the BestGym interior in Mirpur-2."
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfp0cBtYYajjkhuvTqf3mpq9UXThfllWmJPC_KzDayOS5TfVZ6kzB3nximdZvgNsds1NorClK41uImm6w0IZXu9sJWBi32vVUYPM-t8rYoLNYpXVxTmV5m_xpRzJ3ZE92C9Tmnc6uF1Rfa_5eV1DrRJwn7ndXan_KYTSm07rvzh8FOah76d3EjYblFD_g_2taeY_Ei_l7GQ5AVpYXLrLMattzIKj-PMvlbwiba2Vtciy6pnzYz13SGBtPCbhvxbmmwVWK4F5zxmkIJ"
-                alt="Inside PowerSurge Gym"
+                alt="Inside BestGym"
               />
             </div>
             <div className="space-y-stack-md">
               <h2 className="font-headline-lg text-2xl sm:text-headline-lg uppercase italic text-white">
-                About PowerSurge
+                About BestGym
               </h2>
               <p className="font-body-md text-on-surface-variant leading-relaxed">
-                Born from the need for a no-nonsense, high-performance training ground in Mirpur-2, PowerSurge Gym is more than just a fitness center. We are a dedicated ecosystem for physical transformation, blending modern technical expertise with a gritty commitment to results.
+                Born from the need for a no-nonsense, high-performance training ground in Mirpur-2, BestGym is more than just a fitness center. We are a dedicated ecosystem for physical transformation, blending modern technical expertise with a gritty commitment to results.
               </p>
               <ul className="space-y-4 py-4">
                 <li className="flex items-center gap-3">
@@ -463,7 +463,7 @@ export default function Home() {
           <div className="max-w-container-max mx-auto">
             <div className="flex flex-col md:flex-row justify-between items-center mb-12 gap-6">
               <h2 className="font-headline-lg text-2xl sm:text-headline-lg uppercase italic text-white">
-                Inside PowerSurge
+                Inside BestGym
               </h2>
               <button
                 onClick={() => handleOpenModal("Full Gallery View")}
@@ -476,7 +476,7 @@ export default function Home() {
               <div className="col-span-12 md:col-span-8 h-80 overflow-hidden border border-outline-variant rounded-xl">
                 <img
                   className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer"
-                  data-alt="Panoramic shot of the main weightlifting arena at PowerSurge Gym."
+                  data-alt="Panoramic shot of the main weightlifting arena at BestGym."
                   src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPmx48U-9tem7bAsnkcliiRdKazKiXecih3dem_9XMKxOlY2W-NJBPt2HsqB7kThH855vzTdUH1br-xqS1wqkXZXzZ3qWHLHZbY9c-WxuJhHm4kItbA0wtVPD6fchInk0xB140r7eY2t-tYZtii7tHif55_URAOSjcXSOvbiD2iAiZ0QgN1gmEaRdljE7bpgr9URtDkVgz_A7OuF6zwB_nU71K1gtn_BwPZrYGxVAjmBpS8hDTuEy0GUuOcExnaRaKlsRJaMgo-79b"
                   alt="Weightlifting arena"
                 />
@@ -500,7 +500,7 @@ export default function Home() {
               <div className="col-span-12 md:col-span-4 h-64 overflow-hidden border border-outline-variant rounded-xl">
                 <img
                   className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer"
-                  data-alt="The reception area of PowerSurge Gym."
+                  data-alt="The reception area of BestGym."
                   src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMz2L8kklwjMHrKM4nfo3nTO8jiPxWlj-vncfMtrntaRzr3thwD_A6wCDJdirBvC0NW4XhwyaNYn6x259foJjZBYYtp8_ha4zvtMu5Q8bLKjfN1UnpzTxOu-gwOU5Esc20NiCg2hTkic97DGvBEivviV1FycBXRHp5kvCScyntL5LXQmrBPuDbBrPNYUN5D4r0k1WyQqC6qFiu-ltSWK0aEdAlFQPJBuEEnELQK31ggXcFn1Vm7ZVqBPaZT6XMMaOfadfkJ5r9mdOl"
                   alt="Reception area"
                 />
@@ -669,7 +669,7 @@ export default function Home() {
                 <div className="absolute inset-0 bg-primary/10 pointer-events-none" />
               </div>
               <div className="absolute bottom-6 left-6 p-4 bg-black/80 backdrop-blur-md border border-primary/50 rounded-lg">
-                <p className="font-bold text-primary">PowerSurge Gym HQ</p>
+                <p className="font-bold text-primary">BestGym HQ</p>
                 <p className="text-xs text-on-surface-variant">Mirpur-2, Dhaka, Bangladesh</p>
               </div>
             </div>
@@ -758,7 +758,7 @@ export default function Home() {
                   <span className="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
                 </summary>
                 <div className="px-6 pb-6 text-on-surface-variant text-sm leading-relaxed">
-                  Yes, PowerSurge is a co-ed gym with a respectful, professional environment. We have dedicated female trainers and changing rooms.
+                  Yes, BestGym is a co-ed gym with a respectful, professional environment. We have dedicated female trainers and changing rooms.
                 </div>
               </details>
             </div>
@@ -781,7 +781,7 @@ export default function Home() {
               Ready To Become Stronger?
             </h2>
             <p className="font-body-md text-on-surface-variant">
-              Join PowerSurge Today and start your high-performance evolution in Mirpur-2.
+              Join BestGym Today and start your high-performance evolution in Mirpur-2.
             </p>
             <div className="flex flex-wrap justify-center gap-6 pt-8">
               <button
@@ -806,7 +806,7 @@ export default function Home() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-gutter px-4 sm:px-margin-desktop py-stack-lg max-w-container-max mx-auto">
           <div className="space-y-6">
             <div className="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary italic uppercase">
-              PowerSurge Gym
+              BestGym
             </div>
             <p className="text-on-surface-variant text-sm leading-relaxed">
               Engineered for Intensity. The premier training destination in Mirpur-2 for those who demand real progress.
@@ -851,13 +851,13 @@ export default function Home() {
               </li>
               <li className="flex gap-3">
                 <span className="material-symbols-outlined text-primary text-sm">mail</span>
-                <span>info@powersurgegym.com</span>
+                <span>info@bestgym.com</span>
               </li>
             </ul>
           </div>
         </div>
         <div className="px-4 sm:px-margin-desktop py-6 border-t border-outline-variant/30 text-center text-xs text-on-surface-variant uppercase tracking-widest">
-          © 2024 PowerSurge Gym. Engineered for Intensity.
+          © 2024 BestGym. Engineered for Intensity.
         </div>
       </footer>
 

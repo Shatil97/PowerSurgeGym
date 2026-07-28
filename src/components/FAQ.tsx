@@ -18,7 +18,7 @@ export default function FAQ() {
     },
     {
       q: "Can women join?",
-      a: "Yes, PowerSurge is a co-ed gym with a respectful, professional environment. We have dedicated female trainers and changing rooms.",
+      a: "Yes, BestGym is a co-ed gym with a respectful, professional environment. We have dedicated female trainers and changing rooms.",
     },
   ];
 

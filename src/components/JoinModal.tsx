@@ -56,7 +56,7 @@ export default function JoinModal({ isOpen, onClose, selectedPlan }: JoinModalPr
         ) : (
           <div>
             <h3 className="font-headline text-2xl sm:text-3xl font-bold text-white uppercase italic mb-1">
-              Join PowerSurge Gym
+              Join BestGym
             </h3>
             <p className="font-body text-on-surface-variant text-xs mb-6">
               Enter your details below to activate your membership in Mirpur-2.

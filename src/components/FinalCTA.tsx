@@ -19,7 +19,7 @@ export default function FinalCTA({ onOpenModal }: FinalCTAProps) {
           Ready To Become Stronger?
         </h2>
         <p className="font-body text-base sm:text-lg text-on-surface-variant max-w-lg mx-auto">
-          Join PowerSurge Today and start your high-performance evolution in Mirpur-2.
+          Join BestGym Today and start your high-performance evolution in Mirpur-2.
         </p>
 
         <div className="flex flex-wrap justify-center gap-4 pt-4">

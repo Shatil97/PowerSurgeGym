@@ -16,7 +16,7 @@ export default function ContactLocation() {
             <div className="absolute inset-0 bg-primary/10 pointer-events-none" />
           </div>
           <div className="absolute bottom-6 left-6 p-4 bg-black/80 backdrop-blur-md border border-primary/50 rounded-lg">
-            <p className="font-headline font-bold text-primary text-sm uppercase">PowerSurge Gym HQ</p>
+            <p className="font-headline font-bold text-primary text-sm uppercase">BestGym HQ</p>
             <p className="font-body text-xs text-on-surface-variant">Mirpur-2, Dhaka, Bangladesh</p>
           </div>
         </div>

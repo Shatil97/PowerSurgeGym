@@ -21,7 +21,7 @@ export default function About({ onOpenModal }: AboutProps) {
           <div className="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-primary pointer-events-none z-10" />
           <img
             className="w-full aspect-square object-cover border border-outline-variant grayscale hover:grayscale-0 transition-all duration-500 rounded-xl"
-            alt="PowerSurge Gym Floor Mirpur-2"
+            alt="BestGym Floor Mirpur-2"
             src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfp0cBtYYajjkhuvTqf3mpq9UXThfllWmJPC_KzDayOS5TfVZ6kzB3nximdZvgNsds1NorClK41uImm6w0IZXu9sJWBi32vVUYPM-t8rYoLNYpXVxTmV5m_xpRzJ3ZE92C9Tmnc6uF1Rfa_5eV1DrRJwn7ndXan_KYTSm07rvzh8FOah76d3EjYblFD_g_2taeY_Ei_l7GQ5AVpYXLrLMattzIKj-PMvlbwiba2Vtciy6pnzYz13SGBtPCbhvxbmmwVWK4F5zxmkIJ"
           />
         </div>
@@ -29,10 +29,10 @@ export default function About({ onOpenModal }: AboutProps) {
         {/* Content */}
         <div className="space-y-6">
           <h2 className="font-headline text-3xl sm:text-5xl font-bold uppercase italic text-white leading-tight">
-            About PowerSurge
+            About BestGym
           </h2>
           <p className="font-body text-base text-on-surface-variant leading-relaxed">
-            Born from the need for a no-nonsense, high-performance training ground in Mirpur-2, PowerSurge Gym is more than just a fitness center. We are a dedicated ecosystem for physical transformation, blending modern technical expertise with a gritty commitment to results.
+            Born from the need for a no-nonsense, high-performance training ground in Mirpur-2, BestGym is more than just a fitness center. We are a dedicated ecosystem for physical transformation, blending modern technical expertise with a gritty commitment to results.
           </p>
 
           <ul className="space-y-4 py-2">
